@@ -1,0 +1,3931 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo/logo-olive.png",
+    "role": "logo",
+    "alt": "Château de Gandillac, ressourcement en Périgord",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "fe9634fc7a691f51",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 7542,
+      "logo-480.webp": 18992
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Château de Gandillac, ressourcement en Périgord\", sizes: '240px' })"
+  },
+  "logo-clair": {
+    "nom": "logo-clair",
+    "source": "recu/logo/logo-clair.png",
+    "role": "logo",
+    "alt": "Château de Gandillac, ressourcement en Périgord",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "68a82305e9ebfc2d",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-clair-240.webp",
+      "logo-clair-480.webp"
+    ],
+    "poids": {
+      "logo-clair-240.webp": 6558,
+      "logo-clair-480.webp": 16590
+    },
+    "media": "c.media({ nom: 'logo-clair', alt: \"Château de Gandillac, ressourcement en Périgord\", sizes: '240px' })"
+  },
+  "enso": {
+    "nom": "enso",
+    "source": "recu/logo/enso-olive.png",
+    "role": "logo",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "94dcee8974261815",
+    "ratio": null,
+    "largeurs": [
+      240
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "enso-240.webp"
+    ],
+    "poids": {
+      "enso-240.webp": 11008
+    },
+    "media": "c.media({ nom: 'enso', alt: \"\", sizes: '240px' })"
+  },
+  "enso-clair": {
+    "nom": "enso-clair",
+    "source": "recu/logo/enso-clair.png",
+    "role": "logo",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "c0eb938749e7996e",
+    "ratio": null,
+    "largeurs": [
+      240
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "enso-clair-240.webp"
+    ],
+    "poids": {
+      "enso-clair-240.webp": 9690
+    },
+    "media": "c.media({ nom: 'enso-clair', alt: \"\", sizes: '240px' })"
+  },
+  "accueil-ouverture": {
+    "nom": "accueil-ouverture",
+    "source": "recu/site/chateau-gandillac-ressourcement-perigord.jpg",
+    "role": "ouverture",
+    "alt": "Le château de Gandillac et sa tour au soleil couchant, au bout de la grande pelouse",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "9ff2603029878fef",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 54%"
+    },
+    "cadrage": "44% 47%",
+    "sujet": {
+      "x": 19.9,
+      "y": 35.8,
+      "l": 39.8,
+      "h": 27.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.83,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.77,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 960,
+      "source": [
+        1280,
+        960
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 1280 px après recadrage)"
+    ],
+    "fichiers": [
+      "accueil-ouverture-640.webp",
+      "accueil-ouverture-1280.webp",
+      "accueil-ouverture-1920.webp",
+      "accueil-ouverture-mobile-640.webp",
+      "accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-ouverture-640.webp": 41572,
+      "accueil-ouverture-1280.webp": 178628,
+      "accueil-ouverture-1920.webp": 261990,
+      "accueil-ouverture-mobile-640.webp": 301890,
+      "accueil-ouverture-mobile-1080.webp": 529378
+    },
+    "media": "c.media({ nom: 'accueil-ouverture', alt: \"Le château de Gandillac et sa tour au soleil couchant, au bout de la grande pelouse\", cadrage: '44% 47%', cadrageMobile: '50% 54%', sizes: '100vw', priorite: true })"
+  },
+  "silence": {
+    "nom": "silence",
+    "source": "recu/site/parc-17.jpg",
+    "role": "section-fond",
+    "alt": "La prairie fleurie de marguerites devant les bois du domaine",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d81d19438ff289e2",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 41%"
+    },
+    "cadrage": "53% 36%",
+    "sujet": {
+      "x": 36.8,
+      "y": 10.8,
+      "l": 30.9,
+      "h": 50.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 210,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "silence-640.webp",
+      "silence-1280.webp",
+      "silence-1920.webp",
+      "silence-2560.webp",
+      "silence-mobile-640.webp",
+      "silence-mobile-1080.webp"
+    ],
+    "poids": {
+      "silence-640.webp": 94548,
+      "silence-1280.webp": 295740,
+      "silence-1920.webp": 633096,
+      "silence-2560.webp": 887306,
+      "silence-mobile-640.webp": 67296,
+      "silence-mobile-1080.webp": 164888
+    },
+    "media": "c.media({ nom: 'silence', alt: \"La prairie fleurie de marguerites devant les bois du domaine\", cadrage: '53% 36%', cadrageMobile: '50% 41%', sizes: '100vw' })"
+  },
+  "offre-retraite": {
+    "nom": "offre-retraite",
+    "source": "recu/site/agenda-2.jpg",
+    "role": "carte-service",
+    "alt": "La salle de méditation : coussins bleus posés sur le sol clair, grande fenêtre sur le parc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "800c494ca4dd442c",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "42% 50%",
+    "sujet": {
+      "x": 17.6,
+      "y": 27.7,
+      "l": 47.1,
+      "h": 49.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 140,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "offre-retraite-1168.webp"
+    ],
+    "poids": {
+      "offre-retraite-1168.webp": 62862
+    },
+    "media": "c.media({ nom: 'offre-retraite', alt: \"La salle de méditation : coussins bleus posés sur le sol clair, grande fenêtre sur le parc\", cadrage: '42% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "offre-stage": {
+    "nom": "offre-stage",
+    "source": "recu/site/salle-manger-2.jpg",
+    "role": "carte-service",
+    "alt": "La grande table de la salle à manger, sous les tableaux contemporains",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ba3e285856c37428",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 16.2,
+      "y": 27.8,
+      "l": 60.3,
+      "h": 42.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 5,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "offre-stage-1168.webp"
+    ],
+    "poids": {
+      "offre-stage-1168.webp": 79228
+    },
+    "media": "c.media({ nom: 'offre-stage', alt: \"La grande table de la salle à manger, sous les tableaux contemporains\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "offre-chambres": {
+    "nom": "offre-chambres",
+    "source": "recu/site/chambre-hotes-3.jpg",
+    "role": "carte-service",
+    "alt": "Une chambre d'hôtes, fenêtre ouverte sur la campagne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dcb879074c401d2e",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "36% 57%",
+    "sujet": {
+      "x": 25,
+      "y": 43.5,
+      "l": 22.1,
+      "h": 26.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 250,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "offre-chambres-1168.webp"
+    ],
+    "poids": {
+      "offre-chambres-1168.webp": 72654
+    },
+    "media": "c.media({ nom: 'offre-chambres', alt: \"Une chambre d'hôtes, fenêtre ouverte sur la campagne\", cadrage: '36% 57%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "offre-chateau": {
+    "nom": "offre-chateau",
+    "source": "recu/site/hebergement-chambres-hotes.jpg",
+    "role": "carte-service",
+    "alt": "La piscine chauffée, ses transats et la pergola, devant les dépendances en pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "324fa98cea5bceb2",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 15,
+      "y": 20.2,
+      "l": 84.9,
+      "h": 61.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 200,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "offre-chateau-1168.webp"
+    ],
+    "poids": {
+      "offre-chateau-1168.webp": 198678
+    },
+    "media": "c.media({ nom: 'offre-chateau', alt: \"La piscine chauffée, ses transats et la pergola, devant les dépendances en pierre\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "maison-escalier": {
+    "nom": "maison-escalier",
+    "source": "recu/site/entree-escalier-monumental.jpg",
+    "role": "galerie",
+    "alt": "Le palier de l'escalier de pierre monumental et sa balustrade",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b4aefb17d929a3f5",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 52%",
+    "sujet": {
+      "x": 30.9,
+      "y": 33.8,
+      "l": 38.2,
+      "h": 38.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-escalier-1024.webp",
+      "maison-escalier-1168.webp",
+      "maison-escalier-1600.webp"
+    ],
+    "poids": {
+      "maison-escalier-1024.webp": 55072,
+      "maison-escalier-1168.webp": 69506,
+      "maison-escalier-1600.webp": 115334
+    },
+    "media": "c.media({ nom: 'maison-escalier', alt: \"Le palier de l'escalier de pierre monumental et sa balustrade\", cadrage: '52% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "maison-salon2": {
+    "nom": "maison-salon2",
+    "source": "recu/site/salon-2-3.jpg",
+    "role": "galerie",
+    "alt": "Le grand salon et sa cheminée monumentale en pierre du XVIIe siècle",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "35c80c489ee278dd",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 45%",
+    "sujet": {
+      "x": 20.6,
+      "y": 17.6,
+      "l": 48.5,
+      "h": 52.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-salon2-1024.webp",
+      "maison-salon2-1168.webp",
+      "maison-salon2-1600.webp"
+    ],
+    "poids": {
+      "maison-salon2-1024.webp": 104140,
+      "maison-salon2-1168.webp": 130010,
+      "maison-salon2-1600.webp": 220652
+    },
+    "media": "c.media({ nom: 'maison-salon2', alt: \"Le grand salon et sa cheminée monumentale en pierre du XVIIe siècle\", cadrage: '46% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "maison-salon1": {
+    "nom": "maison-salon1",
+    "source": "recu/site/salon-1-3.jpg",
+    "role": "galerie",
+    "alt": "Le petit salon aux murs vert olive, piano et canapés",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7cf4460912e7d886",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 47%",
+    "sujet": {
+      "x": 33.8,
+      "y": 27.9,
+      "l": 33.8,
+      "h": 39.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-salon1-1024.webp",
+      "maison-salon1-1168.webp",
+      "maison-salon1-1600.webp"
+    ],
+    "poids": {
+      "maison-salon1-1024.webp": 88806,
+      "maison-salon1-1168.webp": 111820,
+      "maison-salon1-1600.webp": 188828
+    },
+    "media": "c.media({ nom: 'maison-salon1', alt: \"Le petit salon aux murs vert olive, piano et canapés\", cadrage: '51% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "maison-cuisine": {
+    "nom": "maison-cuisine",
+    "source": "recu/site/cuisine.jpg",
+    "role": "galerie",
+    "alt": "La cuisine, son cantou en pierre et sa table de ferme",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5722349c1d157bef",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 16.2,
+      "y": 19.1,
+      "l": 73.5,
+      "h": 41.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-cuisine-1024.webp",
+      "maison-cuisine-1168.webp",
+      "maison-cuisine-1600.webp"
+    ],
+    "poids": {
+      "maison-cuisine-1024.webp": 87462,
+      "maison-cuisine-1168.webp": 106650,
+      "maison-cuisine-1600.webp": 179320
+    },
+    "media": "c.media({ nom: 'maison-cuisine', alt: \"La cuisine, son cantou en pierre et sa table de ferme\", cadrage: '50% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "maison-tour": {
+    "nom": "maison-tour",
+    "source": "recu/site/espaces-vie-6.jpg",
+    "role": "galerie",
+    "alt": "L'escalier en colimaçon de la tour",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bebff6f373aab3eb",
+    "ratio": "3:4",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 46%",
+    "sujet": {
+      "x": 24.8,
+      "y": 0.5,
+      "l": 43.2,
+      "h": 75.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "maison-tour-1024.webp",
+      "maison-tour-1168.webp",
+      "maison-tour-1600.webp"
+    ],
+    "poids": {
+      "maison-tour-1024.webp": 85688,
+      "maison-tour-1168.webp": 102710,
+      "maison-tour-1600.webp": 150646
+    },
+    "media": "c.media({ nom: 'maison-tour', alt: \"L'escalier en colimaçon de la tour\", cadrage: '55% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "maison-feu": {
+    "nom": "maison-feu",
+    "source": "recu/site/espaces-vie-9.jpg",
+    "role": "galerie",
+    "alt": "Un feu de bois dans l'âtre de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "614729f2805e8088",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 42%",
+    "sujet": {
+      "x": 39.5,
+      "y": 3.8,
+      "l": 27.2,
+      "h": 69.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.82,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-feu-1024.webp",
+      "maison-feu-1168.webp",
+      "maison-feu-1600.webp"
+    ],
+    "poids": {
+      "maison-feu-1024.webp": 51264,
+      "maison-feu-1168.webp": 61364,
+      "maison-feu-1600.webp": 94408
+    },
+    "media": "c.media({ nom: 'maison-feu', alt: \"Un feu de bois dans l'âtre de pierre\", cadrage: '52% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chambre-1": {
+    "nom": "chambre-1",
+    "source": "recu/site/chambre-1.jpg",
+    "role": "galerie",
+    "alt": "La chambre 1 et ses deux fenêtres sur le parc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bb1040ae759c47bf",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 63%",
+    "sujet": {
+      "x": 22,
+      "y": 53.8,
+      "l": 47.6,
+      "h": 32.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-1-1024.webp",
+      "chambre-1-1168.webp",
+      "chambre-1-1600.webp"
+    ],
+    "poids": {
+      "chambre-1-1024.webp": 63240,
+      "chambre-1-1168.webp": 78714,
+      "chambre-1-1600.webp": 126350
+    },
+    "media": "c.media({ nom: 'chambre-1', alt: \"La chambre 1 et ses deux fenêtres sur le parc\", cadrage: '46% 63%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chambre-2": {
+    "nom": "chambre-2",
+    "source": "recu/site/chambre-hotes-2.jpg",
+    "role": "galerie",
+    "alt": "La chambre 2, son armoire ancienne et sa fenêtre ouverte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e608f7ae0b0419ae",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "31% 63%",
+    "sujet": {
+      "x": 16.8,
+      "y": 45.2,
+      "l": 18.8,
+      "h": 40
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-2-1024.webp",
+      "chambre-2-1168.webp",
+      "chambre-2-1600.webp"
+    ],
+    "poids": {
+      "chambre-2-1024.webp": 60042,
+      "chambre-2-1168.webp": 73912,
+      "chambre-2-1600.webp": 117348
+    },
+    "media": "c.media({ nom: 'chambre-2', alt: \"La chambre 2, son armoire ancienne et sa fenêtre ouverte\", cadrage: '31% 63%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chambre-3": {
+    "nom": "chambre-3",
+    "source": "recu/site/chambre-3-4.jpg",
+    "role": "galerie",
+    "alt": "La chambre 3, armoire en noyer et fenêtre sur les prés",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "074503b9ae741667",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "62% 58%",
+    "sujet": {
+      "x": 50.4,
+      "y": 32.7,
+      "l": 27.1,
+      "h": 55.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-3-1024.webp",
+      "chambre-3-1168.webp",
+      "chambre-3-1600.webp"
+    ],
+    "poids": {
+      "chambre-3-1024.webp": 63220,
+      "chambre-3-1168.webp": 78760,
+      "chambre-3-1600.webp": 123606
+    },
+    "media": "c.media({ nom: 'chambre-3', alt: \"La chambre 3, armoire en noyer et fenêtre sur les prés\", cadrage: '62% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chambre-4": {
+    "nom": "chambre-4",
+    "source": "recu/site/chambre-hotes-4.jpg",
+    "role": "galerie",
+    "alt": "La chambre 4, cheminée et fauteuils anciens",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ea433ff3c591b60e",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "58% 47%",
+    "sujet": {
+      "x": 16.2,
+      "y": 23.5,
+      "l": 72.1,
+      "h": 47.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-4-1024.webp",
+      "chambre-4-1168.webp",
+      "chambre-4-1600.webp"
+    ],
+    "poids": {
+      "chambre-4-1024.webp": 81810,
+      "chambre-4-1168.webp": 102334,
+      "chambre-4-1600.webp": 172250
+    },
+    "media": "c.media({ nom: 'chambre-4', alt: \"La chambre 4, cheminée et fauteuils anciens\", cadrage: '58% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chambre-6": {
+    "nom": "chambre-6",
+    "source": "recu/site/chambre-hotes-6.jpg",
+    "role": "galerie",
+    "alt": "La chambre 6 sous les poutres",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9d16f9599e58c08d",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 49%",
+    "sujet": {
+      "x": 35.3,
+      "y": 36.8,
+      "l": 47.1,
+      "h": 23.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.59,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-6-1024.webp",
+      "chambre-6-1168.webp",
+      "chambre-6-1600.webp"
+    ],
+    "poids": {
+      "chambre-6-1024.webp": 59154,
+      "chambre-6-1168.webp": 74874,
+      "chambre-6-1600.webp": 131552
+    },
+    "media": "c.media({ nom: 'chambre-6', alt: \"La chambre 6 sous les poutres\", cadrage: '54% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "parc-fleurs": {
+    "nom": "parc-fleurs",
+    "source": "recu/site/parc-8.jpg",
+    "role": "galerie",
+    "alt": "Un arbre en fleurs au printemps sur la pelouse",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "aeeb7eda6a0a2bbb",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 23.4,
+      "y": 23.9,
+      "l": 50.5,
+      "h": 45.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parc-fleurs-1024.webp",
+      "parc-fleurs-1168.webp",
+      "parc-fleurs-1600.webp"
+    ],
+    "poids": {
+      "parc-fleurs-1024.webp": 236950,
+      "parc-fleurs-1168.webp": 271070,
+      "parc-fleurs-1600.webp": 420176
+    },
+    "media": "c.media({ nom: 'parc-fleurs', alt: \"Un arbre en fleurs au printemps sur la pelouse\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "parc-piscine": {
+    "nom": "parc-piscine",
+    "source": "recu/site/parc-13.jpg",
+    "role": "galerie",
+    "alt": "La piscine chauffée et sa pergola, vue sur la campagne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c2282c6810050165",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 50%",
+    "sujet": {
+      "x": 0.2,
+      "y": 19,
+      "l": 68.8,
+      "h": 44.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parc-piscine-1024.webp",
+      "parc-piscine-1168.webp",
+      "parc-piscine-1600.webp"
+    ],
+    "poids": {
+      "parc-piscine-1024.webp": 139212,
+      "parc-piscine-1168.webp": 177138,
+      "parc-piscine-1600.webp": 301658
+    },
+    "media": "c.media({ nom: 'parc-piscine', alt: \"La piscine chauffée et sa pergola, vue sur la campagne\", cadrage: '44% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "parc-allee": {
+    "nom": "parc-allee",
+    "source": "recu/site/parc-22.jpg",
+    "role": "galerie",
+    "alt": "L'allée d'arbres du parc à l'ombre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "71f4ed1e005d1777",
+    "ratio": "16:9",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 42%",
+    "sujet": {
+      "x": 26.5,
+      "y": 30.9,
+      "l": 48.5,
+      "h": 23.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parc-allee-1024.webp",
+      "parc-allee-1168.webp",
+      "parc-allee-1600.webp"
+    ],
+    "poids": {
+      "parc-allee-1024.webp": 225138,
+      "parc-allee-1168.webp": 291120,
+      "parc-allee-1600.webp": 365424
+    },
+    "media": "c.media({ nom: 'parc-allee', alt: \"L'allée d'arbres du parc à l'ombre\", cadrage: '51% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "parc-automne": {
+    "nom": "parc-automne",
+    "source": "recu/site/parc-11.jpg",
+    "role": "galerie",
+    "alt": "Les arbres du parc en automne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "62d4ae86714d2075",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 27.9,
+      "y": 29.4,
+      "l": 45.6,
+      "h": 42.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parc-automne-1024.webp",
+      "parc-automne-1168.webp",
+      "parc-automne-1600.webp"
+    ],
+    "poids": {
+      "parc-automne-1024.webp": 293406,
+      "parc-automne-1168.webp": 362638,
+      "parc-automne-1600.webp": 663738
+    },
+    "media": "c.media({ nom: 'parc-automne', alt: \"Les arbres du parc en automne\", cadrage: '50% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "parc-foin": {
+    "nom": "parc-foin",
+    "source": "recu/site/parc-28.jpg",
+    "role": "galerie",
+    "alt": "Une botte de foin dans les prés du domaine",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c44c64d0c999887b",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 52%",
+    "sujet": {
+      "x": 22.1,
+      "y": 35.3,
+      "l": 47.1,
+      "h": 33.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.84,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parc-foin-1024.webp",
+      "parc-foin-1168.webp",
+      "parc-foin-1600.webp"
+    ],
+    "poids": {
+      "parc-foin-1024.webp": 175630,
+      "parc-foin-1168.webp": 230274,
+      "parc-foin-1600.webp": 293586
+    },
+    "media": "c.media({ nom: 'parc-foin', alt: \"Une botte de foin dans les prés du domaine\", cadrage: '46% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "parc-couchant": {
+    "nom": "parc-couchant",
+    "source": "recu/site/parc-18.jpg",
+    "role": "galerie",
+    "alt": "Coucher de soleil orangé sur les bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3f6cd8fae6ace08d",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 53%",
+    "sujet": {
+      "x": 29.4,
+      "y": 19.1,
+      "l": 32.4,
+      "h": 57.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parc-couchant-1024.webp",
+      "parc-couchant-1168.webp",
+      "parc-couchant-1600.webp"
+    ],
+    "poids": {
+      "parc-couchant-1024.webp": 104824,
+      "parc-couchant-1168.webp": 127586,
+      "parc-couchant-1600.webp": 192602
+    },
+    "media": "c.media({ nom: 'parc-couchant', alt: \"Coucher de soleil orangé sur les bois\", cadrage: '46% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "johanna": {
+    "nom": "johanna",
+    "source": "recu/site/femme-souriante-chapeau.png",
+    "role": "portrait",
+    "alt": "Johanna, souriante, en chapeau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5b358b8d76df3669",
+    "ratio": "3:4",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "50% 65%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 323,
+      "top": 0,
+      "width": 810,
+      "height": 1080,
+      "source": [
+        1194,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1194 px de large",
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "johanna-480.webp"
+    ],
+    "poids": {
+      "johanna-480.webp": 19472
+    },
+    "media": "c.media({ nom: 'johanna', alt: \"Johanna, souriante, en chapeau\", cadrage: '50% 65%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "vincent": {
+    "nom": "vincent",
+    "source": "recu/site/homme-dunes.jpg",
+    "role": "portrait",
+    "alt": "Vincent dans les dunes au soleil couchant",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f2f8c4f7cf07e01f",
+    "ratio": "3:4",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "50% 59%",
+    "sujet": {
+      "x": 28.1,
+      "y": 40.3,
+      "l": 44.3,
+      "h": 43.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.93,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.65,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 96,
+      "top": 0,
+      "width": 405,
+      "height": 540,
+      "source": [
+        596,
+        540
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "596 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,19 fois (source de 405 px après recadrage)"
+    ],
+    "fichiers": [
+      "vincent-480.webp"
+    ],
+    "poids": {
+      "vincent-480.webp": 13054
+    },
+    "media": "c.media({ nom: 'vincent', alt: \"Vincent dans les dunes au soleil couchant\", cadrage: '50% 59%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "nuit": {
+    "nom": "nuit",
+    "source": "recu/site/agenda-3.jpg",
+    "role": "section-fond",
+    "alt": "La façade du château à la tombée de la nuit, fenêtres allumées",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "78b76655791a6f9e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 60%"
+    },
+    "cadrage": "50% 60%",
+    "sujet": {
+      "x": 4.5,
+      "y": 14.1,
+      "l": 82.5,
+      "h": 71.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 85,
+      "top": 0,
+      "width": 1790,
+      "height": 1007,
+      "source": [
+        2000,
+        1007
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1790 px après recadrage)"
+    ],
+    "fichiers": [
+      "nuit-640.webp",
+      "nuit-1280.webp",
+      "nuit-1920.webp",
+      "nuit-2560.webp",
+      "nuit-mobile-640.webp"
+    ],
+    "poids": {
+      "nuit-640.webp": 16762,
+      "nuit-1280.webp": 43946,
+      "nuit-1920.webp": 71258,
+      "nuit-2560.webp": 102244,
+      "nuit-mobile-640.webp": 26336
+    },
+    "media": "c.media({ nom: 'nuit', alt: \"La façade du château à la tombée de la nuit, fenêtres allumées\", cadrage: '50% 60%', cadrageMobile: '50% 60%', sizes: '100vw' })"
+  },
+  "chateau-ouverture": {
+    "nom": "chateau-ouverture",
+    "source": "recu/site/parc-36.jpg",
+    "role": "ouverture",
+    "alt": "Le château, sa tour et le hêtre pourpre sous un ciel de nuages",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7baeb10b0c53b44d",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 33%"
+    },
+    "cadrage": "44% 52%",
+    "sujet": {
+      "x": 33.1,
+      "y": 46.4,
+      "l": 20.9,
+      "h": 20
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 960,
+      "source": [
+        1280,
+        960
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 1280 px après recadrage)"
+    ],
+    "fichiers": [
+      "chateau-ouverture-640.webp",
+      "chateau-ouverture-1280.webp",
+      "chateau-ouverture-1920.webp",
+      "chateau-ouverture-mobile-640.webp",
+      "chateau-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "chateau-ouverture-640.webp": 71604,
+      "chateau-ouverture-1280.webp": 275464,
+      "chateau-ouverture-1920.webp": 291352,
+      "chateau-ouverture-mobile-640.webp": 136280,
+      "chateau-ouverture-mobile-1080.webp": 264646
+    },
+    "media": "c.media({ nom: 'chateau-ouverture', alt: \"Le château, sa tour et le hêtre pourpre sous un ciel de nuages\", cadrage: '44% 52%', cadrageMobile: '50% 33%', sizes: '100vw', priorite: true })"
+  },
+  "chateau-salle-manger": {
+    "nom": "chateau-salle-manger",
+    "source": "recu/site/salle-manger-3.jpg",
+    "role": "galerie",
+    "alt": "La salle à manger, sa grande table et sa fenêtre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e919cb7ceda3cd9e",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "38% 71%",
+    "sujet": {
+      "x": 6.5,
+      "y": 61.3,
+      "l": 47.2,
+      "h": 37.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chateau-salle-manger-1024.webp",
+      "chateau-salle-manger-1168.webp",
+      "chateau-salle-manger-1600.webp"
+    ],
+    "poids": {
+      "chateau-salle-manger-1024.webp": 84834,
+      "chateau-salle-manger-1168.webp": 105286,
+      "chateau-salle-manger-1600.webp": 168814
+    },
+    "media": "c.media({ nom: 'chateau-salle-manger', alt: \"La salle à manger, sa grande table et sa fenêtre\", cadrage: '38% 71%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chateau-trumeau": {
+    "nom": "chateau-trumeau",
+    "source": "recu/site/salon-2-5.jpg",
+    "role": "galerie",
+    "alt": "Le trumeau sculpté de la cheminée du grand salon",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "07761fcb4e8dc355",
+    "ratio": "3:4",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 43%",
+    "sujet": {
+      "x": 39.1,
+      "y": 35,
+      "l": 17.4,
+      "h": 17.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "chateau-trumeau-1024.webp",
+      "chateau-trumeau-1168.webp",
+      "chateau-trumeau-1600.webp"
+    ],
+    "poids": {
+      "chateau-trumeau-1024.webp": 225006,
+      "chateau-trumeau-1168.webp": 275518,
+      "chateau-trumeau-1600.webp": 293834
+    },
+    "media": "c.media({ nom: 'chateau-trumeau', alt: \"Le trumeau sculpté de la cheminée du grand salon\", cadrage: '48% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "chateau-tour-ouest": {
+    "nom": "chateau-tour-ouest",
+    "source": "recu/site/tour-ouest.jpg",
+    "role": "galerie",
+    "alt": "L'escalier de la tour ouest aux murs ocre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "27fc2d62552756f6",
+    "ratio": "3:4",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 38%",
+    "sujet": {
+      "x": 33.8,
+      "y": 25,
+      "l": 51.5,
+      "h": 26.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "chateau-tour-ouest-1024.webp",
+      "chateau-tour-ouest-1168.webp",
+      "chateau-tour-ouest-1600.webp"
+    ],
+    "poids": {
+      "chateau-tour-ouest-1024.webp": 139346,
+      "chateau-tour-ouest-1168.webp": 168258,
+      "chateau-tour-ouest-1600.webp": 253428
+    },
+    "media": "c.media({ nom: 'chateau-tour-ouest', alt: \"L'escalier de la tour ouest aux murs ocre\", cadrage: '53% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "chateau-cuisine": {
+    "nom": "chateau-cuisine",
+    "source": "recu/site/cuisine-4.jpg",
+    "role": "galerie",
+    "alt": "La cuisine baignée de soleil et sa cheminée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1ab5314095adc996",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "65% 55%",
+    "sujet": {
+      "x": 54,
+      "y": 38.1,
+      "l": 34.5,
+      "h": 33.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chateau-cuisine-1024.webp",
+      "chateau-cuisine-1168.webp",
+      "chateau-cuisine-1600.webp"
+    ],
+    "poids": {
+      "chateau-cuisine-1024.webp": 98120,
+      "chateau-cuisine-1168.webp": 119470,
+      "chateau-cuisine-1600.webp": 191732
+    },
+    "media": "c.media({ nom: 'chateau-cuisine', alt: \"La cuisine baignée de soleil et sa cheminée\", cadrage: '65% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "aile-est": {
+    "nom": "aile-est",
+    "source": "recu/site/projet.png",
+    "role": "section-fond",
+    "alt": "L'aile Est, longue bâtisse en pierre avant travaux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "88ee2e313f309cf1",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "47% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 16.8,
+      "l": 98,
+      "h": 48.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "aile-est-640.webp",
+      "aile-est-1280.webp",
+      "aile-est-1920.webp",
+      "aile-est-2560.webp",
+      "aile-est-mobile-640.webp"
+    ],
+    "poids": {
+      "aile-est-640.webp": 53862,
+      "aile-est-1280.webp": 213986,
+      "aile-est-1920.webp": 282704,
+      "aile-est-2560.webp": 387870,
+      "aile-est-mobile-640.webp": 161948
+    },
+    "media": "c.media({ nom: 'aile-est', alt: \"L'aile Est, longue bâtisse en pierre avant travaux\", cadrage: '47% 45%', cadrageMobile: '50% 45%', sizes: '100vw' })"
+  },
+  "aile-est-2": {
+    "nom": "aile-est-2",
+    "source": "recu/site/projet-2.jpg",
+    "role": "galerie",
+    "alt": "Le mur de pierre et le porche de l'aile Est",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c2129464eb73cc97",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "42% 61%",
+    "sujet": {
+      "x": 0.3,
+      "y": 9.6,
+      "l": 88.7,
+      "h": 86.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aile-est-2-1024.webp",
+      "aile-est-2-1168.webp",
+      "aile-est-2-1600.webp"
+    ],
+    "poids": {
+      "aile-est-2-1024.webp": 173822,
+      "aile-est-2-1168.webp": 222744,
+      "aile-est-2-1600.webp": 293606
+    },
+    "media": "c.media({ nom: 'aile-est-2', alt: \"Le mur de pierre et le porche de l'aile Est\", cadrage: '42% 61%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "plan-rdc": {
+    "nom": "plan-rdc",
+    "source": "recu/site/projet-5.png",
+    "role": "vignette",
+    "alt": "Plan du rez-de-chaussée de l'aile Est par l'architecte",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "2dc138e273199f57",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 19.1,
+      "y": 31.6,
+      "l": 57.4,
+      "h": 36.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 32,
+      "width": 1942,
+      "height": 1457,
+      "source": [
+        1942,
+        1520
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plan-rdc-640.webp",
+      "plan-rdc-800.webp"
+    ],
+    "poids": {
+      "plan-rdc-640.webp": 23654,
+      "plan-rdc-800.webp": 36656
+    },
+    "media": "c.media({ nom: 'plan-rdc', alt: \"Plan du rez-de-chaussée de l'aile Est par l'architecte\", cadrage: '51% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "plan-facade": {
+    "nom": "plan-facade",
+    "source": "recu/site/projet-7.png",
+    "role": "vignette",
+    "alt": "Élévation de la façade de l'aile Est par l'architecte",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b495a55ccd19c169",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 30.2,
+      "y": 26.5,
+      "l": 44.8,
+      "h": 33.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 105,
+      "top": 0,
+      "width": 1600,
+      "height": 1200,
+      "source": [
+        1740,
+        1200
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plan-facade-640.webp",
+      "plan-facade-800.webp"
+    ],
+    "poids": {
+      "plan-facade-640.webp": 39730,
+      "plan-facade-800.webp": 66760
+    },
+    "media": "c.media({ nom: 'plan-facade', alt: \"Élévation de la façade de l'aile Est par l'architecte\", cadrage: '50% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "parc-vue": {
+    "nom": "parc-vue",
+    "source": "recu/site/parc-23.jpg",
+    "role": "galerie",
+    "alt": "La vue depuis le château sur la cour et la campagne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b11b6c0a9ba157ec",
+    "ratio": "16:10",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "62% 46%",
+    "sujet": {
+      "x": 35.3,
+      "y": 31.5,
+      "l": 54.4,
+      "h": 27
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1274
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parc-vue-1024.webp",
+      "parc-vue-1168.webp",
+      "parc-vue-1600.webp"
+    ],
+    "poids": {
+      "parc-vue-1024.webp": 141604,
+      "parc-vue-1168.webp": 183558,
+      "parc-vue-1600.webp": 263370
+    },
+    "media": "c.media({ nom: 'parc-vue', alt: \"La vue depuis le château sur la cour et la campagne\", cadrage: '62% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 10' })"
+  },
+  "retraites-ouverture": {
+    "nom": "retraites-ouverture",
+    "source": "recu/site/espace-ephemere.jpg",
+    "role": "ouverture",
+    "alt": "La salle de méditation : coussins bleus en rangs, gong et armoire ancienne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "37a209d46beb224e",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 44%"
+    },
+    "cadrage": "61% 44%",
+    "sujet": {
+      "x": 27.9,
+      "y": 0.5,
+      "l": 71.9,
+      "h": 86.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "retraites-ouverture-640.webp",
+      "retraites-ouverture-1280.webp",
+      "retraites-ouverture-1920.webp",
+      "retraites-ouverture-mobile-640.webp",
+      "retraites-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "retraites-ouverture-640.webp": 31370,
+      "retraites-ouverture-1280.webp": 98158,
+      "retraites-ouverture-1920.webp": 190406,
+      "retraites-ouverture-mobile-640.webp": 47796,
+      "retraites-ouverture-mobile-1080.webp": 102676
+    },
+    "media": "c.media({ nom: 'retraites-ouverture', alt: \"La salle de méditation : coussins bleus en rangs, gong et armoire ancienne\", cadrage: '61% 44%', cadrageMobile: '50% 44%', sizes: '100vw', priorite: true })"
+  },
+  "retraites-salle": {
+    "nom": "retraites-salle",
+    "source": "recu/site/espace-ephemere-2.jpg",
+    "role": "galerie",
+    "alt": "Les coussins de méditation posés devant la cheminée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "187f5f37bba75e49",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 49%",
+    "sujet": {
+      "x": 26.5,
+      "y": 32.4,
+      "l": 48.5,
+      "h": 35.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "retraites-salle-1024.webp",
+      "retraites-salle-1168.webp",
+      "retraites-salle-1600.webp"
+    ],
+    "poids": {
+      "retraites-salle-1024.webp": 48900,
+      "retraites-salle-1168.webp": 59618,
+      "retraites-salle-1600.webp": 97056
+    },
+    "media": "c.media({ nom: 'retraites-salle', alt: \"Les coussins de méditation posés devant la cheminée\", cadrage: '52% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "retraites-feu": {
+    "nom": "retraites-feu",
+    "source": "recu/site/agenda.jpg",
+    "role": "galerie",
+    "alt": "Bûches et feu de cheminée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0abe7248264d1d1d",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 51%",
+    "sujet": {
+      "x": 17.6,
+      "y": 32.4,
+      "l": 50,
+      "h": 35.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "retraites-feu-1024.webp",
+      "retraites-feu-1168.webp",
+      "retraites-feu-1600.webp"
+    ],
+    "poids": {
+      "retraites-feu-1024.webp": 45014,
+      "retraites-feu-1168.webp": 54284,
+      "retraites-feu-1600.webp": 80672
+    },
+    "media": "c.media({ nom: 'retraites-feu', alt: \"Bûches et feu de cheminée\", cadrage: '44% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grok/retraite-assise": {
+    "nom": "grok/retraite-assise",
+    "source": "recu/grok/g-retraite-assise.jpg",
+    "role": "section-fond",
+    "alt": "Un petit groupe médite en silence sur des coussins bleus, de dos, dans une salle lumineuse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "79d4de223c3c6bd8",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 52%"
+    },
+    "cadrage": "64% 52%",
+    "sujet": {
+      "x": 25,
+      "y": 0,
+      "l": 75,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/retraite-assise-640.webp",
+      "grok/retraite-assise-1280.webp",
+      "grok/retraite-assise-1920.webp",
+      "grok/retraite-assise-2560.webp",
+      "grok/retraite-assise-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/retraite-assise-640.webp": 32832,
+      "grok/retraite-assise-1280.webp": 110004,
+      "grok/retraite-assise-1920.webp": 194500,
+      "grok/retraite-assise-2560.webp": 282440,
+      "grok/retraite-assise-mobile-640.webp": 84972
+    },
+    "media": "c.media({ nom: 'grok/retraite-assise', alt: \"Un petit groupe médite en silence sur des coussins bleus, de dos, dans une salle lumineuse\", cadrage: '64% 52%', cadrageMobile: '50% 52%', sizes: '100vw' })"
+  },
+  "grok/marche-prairie": {
+    "nom": "grok/marche-prairie",
+    "source": "recu/grok/g-marche-prairie.jpg",
+    "role": "galerie",
+    "alt": "Deux personnes marchent lentement dans une prairie de marguerites à l'aube",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "505b2d5e9ef84210",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1152 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,39 fois (source de 1152 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/marche-prairie-1024.webp",
+      "grok/marche-prairie-1168.webp",
+      "grok/marche-prairie-1600.webp"
+    ],
+    "poids": {
+      "grok/marche-prairie-1024.webp": 222376,
+      "grok/marche-prairie-1168.webp": 249424,
+      "grok/marche-prairie-1600.webp": 285602
+    },
+    "media": "c.media({ nom: 'grok/marche-prairie', alt: \"Deux personnes marchent lentement dans une prairie de marguerites à l'aube\", cadrage: '46% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/tisane": {
+    "nom": "grok/tisane",
+    "source": "recu/grok/g-tisane.jpg",
+    "role": "vignette",
+    "alt": "Une tasse de tisane fumante posée sur un rebord de fenêtre en pierre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b3eab67e4c1fd880",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 96,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/tisane-640.webp",
+      "grok/tisane-800.webp"
+    ],
+    "poids": {
+      "grok/tisane-640.webp": 34372,
+      "grok/tisane-800.webp": 51456
+    },
+    "media": "c.media({ nom: 'grok/tisane', alt: \"Une tasse de tisane fumante posée sur un rebord de fenêtre en pierre\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "stage-ouverture": {
+    "nom": "stage-ouverture",
+    "source": "recu/site/salle-manger-5.jpg",
+    "role": "ouverture",
+    "alt": "La grande salle à manger dressée, ouverte sur le parc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a4ed38a9fc49389f",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 42%"
+    },
+    "cadrage": "51% 42%",
+    "sujet": {
+      "x": 27.9,
+      "y": 29.4,
+      "l": 45.6,
+      "h": 23.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stage-ouverture-640.webp",
+      "stage-ouverture-1280.webp",
+      "stage-ouverture-1920.webp",
+      "stage-ouverture-mobile-640.webp",
+      "stage-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "stage-ouverture-640.webp": 32106,
+      "stage-ouverture-1280.webp": 83986,
+      "stage-ouverture-1920.webp": 144610,
+      "stage-ouverture-mobile-640.webp": 54748,
+      "stage-ouverture-mobile-1080.webp": 100442
+    },
+    "media": "c.media({ nom: 'stage-ouverture', alt: \"La grande salle à manger dressée, ouverte sur le parc\", cadrage: '51% 42%', cadrageMobile: '50% 42%', sizes: '100vw', priorite: true })"
+  },
+  "grok/stage-yoga": {
+    "nom": "grok/stage-yoga",
+    "source": "recu/grok/g-stage-yoga.jpg",
+    "role": "carte-service",
+    "alt": "Un petit groupe en posture de yoga, de dos, sur un parquet ancien",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d065c37daf906e65",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 16.7,
+      "l": 100,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 161,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/stage-yoga-1168.webp"
+    ],
+    "poids": {
+      "grok/stage-yoga-1168.webp": 117248
+    },
+    "media": "c.media({ nom: 'grok/stage-yoga', alt: \"Un petit groupe en posture de yoga, de dos, sur un parquet ancien\", cadrage: '50% 58%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/seminaire": {
+    "nom": "grok/seminaire",
+    "source": "recu/grok/g-seminaire.jpg",
+    "role": "carte-service",
+    "alt": "Une équipe en séminaire autour d'une longue table de bois",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "acb044bded39a8f9",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 107,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/seminaire-1168.webp"
+    ],
+    "poids": {
+      "grok/seminaire-1168.webp": 104324
+    },
+    "media": "c.media({ nom: 'grok/seminaire', alt: \"Une équipe en séminaire autour d'une longue table de bois\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/cercle": {
+    "nom": "grok/cercle",
+    "source": "recu/grok/g-cercle.jpg",
+    "role": "carte-service",
+    "alt": "Un cercle de femmes assises sur des coussins à l'ombre d'un grand arbre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e80f6a8f8c846269",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "49% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 77.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cercle-1168.webp"
+    ],
+    "poids": {
+      "grok/cercle-1168.webp": 213790
+    },
+    "media": "c.media({ nom: 'grok/cercle', alt: \"Un cercle de femmes assises sur des coussins à l'ombre d'un grand arbre\", cadrage: '49% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "stage-terrasse": {
+    "nom": "stage-terrasse",
+    "source": "recu/site/parc-12.jpg",
+    "role": "galerie",
+    "alt": "La terrasse ombragée, ses tables de bois contre le mur de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c7b86c34bc38bcf9",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 49%",
+    "sujet": {
+      "x": 15.6,
+      "y": 23.1,
+      "l": 66.1,
+      "h": 53
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stage-terrasse-1024.webp",
+      "stage-terrasse-1168.webp",
+      "stage-terrasse-1600.webp"
+    ],
+    "poids": {
+      "stage-terrasse-1024.webp": 226602,
+      "stage-terrasse-1168.webp": 287910,
+      "stage-terrasse-1600.webp": 354660
+    },
+    "media": "c.media({ nom: 'stage-terrasse', alt: \"La terrasse ombragée, ses tables de bois contre le mur de pierre\", cadrage: '47% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "sejourner-ouverture": {
+    "nom": "sejourner-ouverture",
+    "source": "recu/site/chambre-4-5.jpg",
+    "role": "ouverture",
+    "alt": "Une chambre lumineuse, tapis ancien et lit fait de frais",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b833f4cf65399b8e",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "35% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 40.8,
+      "l": 46.8,
+      "h": 22
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sejourner-ouverture-640.webp",
+      "sejourner-ouverture-1280.webp",
+      "sejourner-ouverture-1920.webp",
+      "sejourner-ouverture-mobile-640.webp",
+      "sejourner-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "sejourner-ouverture-640.webp": 59658,
+      "sejourner-ouverture-1280.webp": 199922,
+      "sejourner-ouverture-1920.webp": 288174,
+      "sejourner-ouverture-mobile-640.webp": 112848,
+      "sejourner-ouverture-mobile-1080.webp": 219874
+    },
+    "media": "c.media({ nom: 'sejourner-ouverture', alt: \"Une chambre lumineuse, tapis ancien et lit fait de frais\", cadrage: '35% 50%', cadrageMobile: '50% 50%', sizes: '100vw', priorite: true })"
+  },
+  "privatiser": {
+    "nom": "privatiser",
+    "source": "recu/site/hebergement-privatisez-gandillac-4.jpg",
+    "role": "section-fond",
+    "alt": "La table du dîner dressée aux chandelles",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "741cdc3be282fe26",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "49% 36%",
+    "sujet": {
+      "x": 22.1,
+      "y": 3.3,
+      "l": 50,
+      "h": 58.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 315,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "privatiser-640.webp",
+      "privatiser-1280.webp",
+      "privatiser-1920.webp",
+      "privatiser-2560.webp",
+      "privatiser-mobile-640.webp",
+      "privatiser-mobile-1080.webp"
+    ],
+    "poids": {
+      "privatiser-640.webp": 25886,
+      "privatiser-1280.webp": 82418,
+      "privatiser-1920.webp": 171654,
+      "privatiser-2560.webp": 241852,
+      "privatiser-mobile-640.webp": 67894,
+      "privatiser-mobile-1080.webp": 136258
+    },
+    "media": "c.media({ nom: 'privatiser', alt: \"La table du dîner dressée aux chandelles\", cadrage: '49% 36%', cadrageMobile: '50% 48%', sizes: '100vw' })"
+  },
+  "petit-dejeuner": {
+    "nom": "petit-dejeuner",
+    "source": "recu/site/espaces-vie-4.jpg",
+    "role": "galerie",
+    "alt": "Un panier de fruits et de légumes du jardin sur la table",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "989d10609f457431",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 49%",
+    "sujet": {
+      "x": 22.5,
+      "y": 12.4,
+      "l": 70.3,
+      "h": 79.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "petit-dejeuner-1024.webp",
+      "petit-dejeuner-1168.webp",
+      "petit-dejeuner-1600.webp"
+    ],
+    "poids": {
+      "petit-dejeuner-1024.webp": 181936,
+      "petit-dejeuner-1168.webp": 229462,
+      "petit-dejeuner-1600.webp": 307188
+    },
+    "media": "c.media({ nom: 'petit-dejeuner', alt: \"Un panier de fruits et de légumes du jardin sur la table\", cadrage: '57% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "contact-ouverture": {
+    "nom": "contact-ouverture",
+    "source": "recu/site/parc-6.jpg",
+    "role": "ouverture",
+    "alt": "La clôture de châtaignier et les prés sous les nuages",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9dbb8bcab25fc987",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 61%"
+    },
+    "cadrage": "63% 61%",
+    "sujet": {
+      "x": 33.8,
+      "y": 47.1,
+      "l": 58.8,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "contact-ouverture-640.webp",
+      "contact-ouverture-1280.webp",
+      "contact-ouverture-1920.webp",
+      "contact-ouverture-mobile-640.webp",
+      "contact-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "contact-ouverture-640.webp": 80608,
+      "contact-ouverture-1280.webp": 299626,
+      "contact-ouverture-1920.webp": 402608,
+      "contact-ouverture-mobile-640.webp": 160194,
+      "contact-ouverture-mobile-1080.webp": 264490
+    },
+    "media": "c.media({ nom: 'contact-ouverture', alt: \"La clôture de châtaignier et les prés sous les nuages\", cadrage: '63% 61%', cadrageMobile: '50% 61%', sizes: '100vw', priorite: true })"
+  },
+  "page-404": {
+    "nom": "page-404",
+    "source": "recu/site/parc-7.jpg",
+    "role": "404",
+    "alt": "Un chemin fauché dans la prairie",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ae74569e2d16759d",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 47%"
+    },
+    "cadrage": "51% 47%",
+    "sujet": {
+      "x": 30.9,
+      "y": 33.8,
+      "l": 39.7,
+      "h": 26.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "page-404-640.webp",
+      "page-404-1280.webp",
+      "page-404-1920.webp",
+      "page-404-mobile-640.webp",
+      "page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "page-404-640.webp": 73440,
+      "page-404-1280.webp": 276656,
+      "page-404-1920.webp": 365380,
+      "page-404-mobile-640.webp": 146422,
+      "page-404-mobile-1080.webp": 293368
+    },
+    "media": "c.media({ nom: 'page-404', alt: \"Un chemin fauché dans la prairie\", cadrage: '51% 47%', cadrageMobile: '50% 47%', sizes: '100vw' })"
+  }
+}

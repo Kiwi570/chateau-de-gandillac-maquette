@@ -1,0 +1,20 @@
+… mesures
+  14/273
+  39/273
+  68/273
+  93/273
+  123/273
+  144/273
+  167/273
+  197/273
+  217/273
+  242/273
+  267/273
+  fait en 340 s
+… mesures:balayage
+  fait en 55 s
+… ecran
+  fait en 16 s
+
+Échecs : 0 · À regarder : 7 · Non lancé : 0
+Rapport : /home/claude/chateau-de-gandillac-maquette/_audit/rapport/rapport.md (passe 20261203-195613-complet-partiel)

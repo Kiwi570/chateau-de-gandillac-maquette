@@ -1,0 +1,551 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Réserver",
+    "appeler": "Appeler",
+    "sommaire": "Le château",
+    "confort": "Suivre le château",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de travail : formulaires et réservations simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Ressourcement en Périgord",
+    "mentions": "Mentions légales et politique de confidentialité : à compléter",
+    "ecrire": "Écrire",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "nouvelOnglet": "(nouvel onglet)",
+    "donnees": "Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.",
+    "compte": {
+      "jours": "Dans {n} jours",
+      "demain": "Demain",
+      "encours": "En ce moment",
+      "termine": "Terminé"
+    }
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Château de Gandillac : retraites, stages et chambres d'hôtes en Périgord",
+      "description": "Un château des XVe au XVIIIe siècle et 14 hectares de prés et de bois en Dordogne : retraites silencieuses de méditation, stages et séminaires, chambres d'hôtes et gîte de groupe.",
+      "nav": "Accueil",
+      "partageAlt": "Le château de Gandillac au soleil couchant, au bout de sa grande pelouse",
+      "accroche": "Une maison pour se poser"
+    },
+    "le-chateau": {
+      "titre": "Le château : la maison, le parc et l'aile Est",
+      "description": "Une tour du XVe siècle, une cheminée du XVIIe, des salons en enfilade, 14 hectares de parc et une aile Est qui devient un espace d'activités.",
+      "nav": "Le château",
+      "partageAlt": "Le château de Gandillac, sa tour et son hêtre pourpre",
+      "accroche": "Cinq siècles de pierre"
+    },
+    "retraites": {
+      "titre": "Retraites silencieuses de méditation au château de Gandillac",
+      "description": "Des retraites silencieuses de pleine conscience guidées par Johanna, instructrice formée à l'IMA, dans une salle de 45 m² ouverte sur le parc.",
+      "nav": "Retraites",
+      "partageAlt": "La salle de méditation du château, coussins bleus et gong",
+      "accroche": "Retraites silencieuses"
+    },
+    "organiser-un-stage": {
+      "titre": "Organiser un stage ou un séminaire au château de Gandillac",
+      "description": "Stage de yoga, cercle, séminaire : louez les espaces du château, hébergement et repas compris, ou le château entier. Gare TGV à 40 minutes.",
+      "nav": "Organiser un stage",
+      "partageAlt": "La grande salle à manger du château dressée pour un groupe",
+      "accroche": "Votre stage au vert"
+    },
+    "sejourner": {
+      "titre": "Séjourner : chambres d'hôtes et château à privatiser",
+      "description": "Cinq chambres d'hôtes de 34 à 54 m² à partir de 115 € la nuit, ou le château entier pour 15 personnes, piscine chauffée et domaine en exclusivité.",
+      "nav": "Séjourner",
+      "partageAlt": "Une chambre lumineuse du château, tapis ancien",
+      "accroche": "Dès 115 € la nuit"
+    },
+    "contact": {
+      "titre": "Contact et accès : château de Gandillac",
+      "description": "660 route du Château, 24320 Saint-Martial-Viveyrol. Téléphone, e-mail, accès depuis la gare TGV et l'aéroport.",
+      "nav": "Contact",
+      "partageAlt": "Les prés du domaine sous les nuages",
+      "accroche": "Écrire, appeler, venir"
+    },
+    "404": {
+      "titre": "Page introuvable : château de Gandillac",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Un chemin fauché dans la prairie",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "lieu": "Saint-Martial-Viveyrol, Dordogne",
+      "titre1": "Une maison",
+      "titre2": "pour se poser",
+      "texte": "Un château des XVe au XVIIIe siècle, 14 hectares de prés et de bois en Périgord. On y vient en retraite silencieuse, pour un stage, une nuit ou une semaine entre amis.",
+      "action": "Les quatre façons de venir",
+      "info": "Chambres d'hôtes dès 115 € la nuit",
+      "info2": "Gîte jusqu'à 15 personnes",
+      "sceau": "Ressourcement en Périgord"
+    },
+    "venir": {
+      "titre": "Quatre façons de venir",
+      "texte": "Seul, à deux, à quinze ou avec votre groupe : le château s'ouvre selon ce que vous venez y chercher.",
+      "retraite": {
+        "titre": "Une retraite silencieuse",
+        "texte": "Méditation de pleine conscience guidée par Johanna, dans une salle ouverte sur le parc.",
+        "chiffre": "45",
+        "unite": "m²",
+        "legende": "de salle, une douzaine de places",
+        "lien": "Les retraites"
+      },
+      "stage": {
+        "titre": "Votre stage ou séminaire",
+        "texte": "Yoga, cercle, séminaire de managers : louez les espaces, ou tout le château.",
+        "chiffre": "2",
+        "unite": "formules",
+        "legende": "les espaces seuls, ou le château entier",
+        "lien": "Organiser un stage"
+      },
+      "chambres": {
+        "titre": "Une chambre d'hôtes",
+        "texte": "Cinq chambres de 34 à 54 m², salle de bain privée, petit-déjeuner au choix.",
+        "chiffre": "115",
+        "unite": "€",
+        "legende": "la nuit, à partir de",
+        "lien": "Voir les chambres"
+      },
+      "chateau": {
+        "titre": "Le château pour vous",
+        "texte": "Le logis entier, la piscine chauffée et le domaine en exclusivité, quelques jours ou une semaine.",
+        "chiffre": "15",
+        "unite": "personnes",
+        "legende": "en gîte de groupe",
+        "lien": "Privatiser le château"
+      }
+    },
+    "silence": {
+      "surtitre": "Retraites silencieuses",
+      "titre": "Le silence se fait",
+      "agite": "Tout bouge encore.",
+      "calme": "Le silence s'est fait.",
+      "compteur": "de calme",
+      "carteTitre": "Une retraite, ici",
+      "carteTexte": "On marche, on s'assoit, on se tait. Les retraites de Gandillac sont des retraites silencieuses de pleine conscience, guidées par Johanna, instructrice formée à l'IMA (Institute of Mindfulness-Based Approaches).",
+      "f1": "45 m²",
+      "f1l": "de salle chauffée par le sol",
+      "f2": "12",
+      "f2l": "personnes environ",
+      "f3": "Fournis",
+      "f3l": "coussins et tapis",
+      "f4": "14 ha",
+      "f4l": "de prés et de bois autour",
+      "lien": "Les retraites",
+      "ecrire": "Écrire à Johanna"
+    },
+    "maison": {
+      "titre": "La maison",
+      "texte": "Des meubles de famille et des meubles chinés, des cheminées de pierre et des tableaux d'aujourd'hui : une maison ancienne où l'on vit, pas un musée.",
+      "frise1": "XVe siècle",
+      "frise1t": "La plus ancienne des deux tours",
+      "frise2": "XVIIe siècle",
+      "frise2t": "La cheminée monumentale du grand salon",
+      "frise3": "Révolution",
+      "frise3t": "La seconde tour est amputée : il lui reste deux étages",
+      "frise4": "Aujourd'hui",
+      "frise4t": "L'aile Est devient un espace d'activités",
+      "escalier": "L'escalier de pierre monumental monte aux chambres",
+      "salon2": "Grand salon : cheminée monumentale du XVIIe siècle",
+      "salon1": "Petit salon : murs olive, piano et cheminée en bois",
+      "cuisine": "La cuisine et son cantou",
+      "tour": "Un escalier de tour",
+      "feu": "Un feu dans l'âtre, les soirs d'hiver",
+      "lien": "Visiter le château"
+    },
+    "chambres": {
+      "titre": "Les chambres d'hôtes",
+      "texte": "Vastes et lumineuses, chacune avec sa salle de bain ou sa salle d'eau et ses toilettes. Matelas neufs en latex naturel, housses en chanvre bio.",
+      "prix": "Dès 115 € la nuit",
+      "personnes": "pers.",
+      "lien": "Réserver une chambre",
+      "echelle": "Chaque carré est dessiné à l'échelle de la chambre.",
+      "chambre": "Chambre"
+    },
+    "parc": {
+      "titre": "Le parc",
+      "texte": "On s'y promène, on nage, on lit sous un arbre. Pétanque, badminton et volley pour ceux qui veulent bouger, transats au bord de la piscine pour les autres.",
+      "c1l": "hectares de parc",
+      "c2l": "hectares de bois",
+      "c3l": "de vue sur la campagne",
+      "piscine": "Piscine chauffée, de mai à septembre"
+    },
+    "hotes": {
+      "titre": "Vos hôtes",
+      "johanna": "Johanna",
+      "johannaRole": "Conçoit et guide les retraites",
+      "johannaTexte": "Après des études de lettres et un troisième cycle de philosophie, Johanna découvre le zen et la méditation à Osaka, il y a une quinzaine d'années. Elle se forme ensuite à l'IMA à la pleine conscience et à la réduction du stress.",
+      "vincent": "Vincent",
+      "vincentRole": "Vous accueille et veille sur la maison",
+      "vincentTexte": "Ingénieur informaticien pendant plus de vingt-cinq ans, aux quatre coins du monde, Vincent a cédé sa société. Il s'occupe aujourd'hui de la logistique du château et de l'accueil des hôtes."
+    },
+    "venir2": {
+      "titre": "Venir à Gandillac",
+      "agendaTitre": "Prochaine date",
+      "evenement": "Traversée d'hiver",
+      "evenementType": "Retraite de yoga et tarot avec Nina Costa",
+      "evenementDates": "Du 18 au 21 février 2027",
+      "details": "Détails et inscription",
+      "accesTitre": "Accès",
+      "gare": "Gare TGV",
+      "gareT": "40 min",
+      "aeroport": "Aéroport international",
+      "aeroportT": "1 h",
+      "transferts": "Transferts depuis la gare ou l'aéroport sur demande.",
+      "carteChateau": "Gandillac",
+      "itineraire": "Écrire pour préparer votre venue"
+    },
+    "fin": {
+      "titre": "Venez vous poser",
+      "texte": "Une question, une date, une envie de silence : Johanna et Vincent vous répondent.",
+      "reserver": "Réserver une chambre",
+      "groupe": "Organiser un séjour de groupe",
+      "ecrire": "Écrire au château"
+    }
+  },
+  "introuvable": {
+    "titre": "Ce chemin ne mène nulle part",
+    "texte": "La page que vous cherchez n'existe pas ou plus. Le parc, lui, est toujours là.",
+    "retour": "Revenir à la maison"
+  },
+  "chateau": {
+    "ouverture": {
+      "surtitre": "Le château",
+      "titre1": "Cinq siècles",
+      "titre2": "de pierre",
+      "texte": "Une tour du XVe siècle, une cheminée du XVIIe, des salons en enfilade et un parc de 14 hectares : une maison ancienne où l'on vit, pas un musée.",
+      "action": "La maison pièce par pièce",
+      "info": "14 hectares, vue à 270°"
+    },
+    "tours": {
+      "titre": "Deux tours, deux histoires",
+      "texte": "La plus ancienne date du XVe siècle. La seconde a été amputée à la Révolution : il ne lui reste que deux étages. Entre elles, le logis a traversé les siècles jusqu'au XVIIIe.",
+      "t1": "XVe siècle",
+      "t1l": "La plus ancienne des deux tours",
+      "t2": "Révolution",
+      "t2l": "La seconde tour perd ses étages : il lui en reste deux",
+      "manque": "Les étages perdus"
+    },
+    "pieces": {
+      "titre": "La maison, pièce par pièce",
+      "texte": "Des meubles de famille, des meubles chinés et quelques meubles modernes de qualité ; des éléments anciens et des tableaux surtout modernes et contemporains.",
+      "entree": "L'entrée",
+      "entreeT": "La porte d'entrée s'ouvre sur un escalier de pierre monumental, qui monte aux chambres du premier étage.",
+      "salle": "La salle à manger",
+      "salleT": "Grande pièce à la cheminée de pierre, ouverte sur la cuisine. Elle se transforme à la demande en espace de méditation de 45 m².",
+      "cuisine": "La cuisine",
+      "cuisineT": "Une vraie cuisine de maison, avec son cantou : la grande cheminée traditionnelle du Périgord.",
+      "salon1": "Le petit salon",
+      "salon1T": "Cheminée en bois et trumeau peint d'une scène de chasse.",
+      "salon2": "Le grand salon",
+      "salon2T": "Une cheminée monumentale en pierre du XVIIe siècle. Les deux salons se suivent en enfilade.",
+      "tours": "Les tours et leurs escaliers",
+      "toursT": "Des escaliers qui tournent dans la pierre, des murs ocre, des paliers où l'on s'arrête.",
+      "chambres": "Sept chambres",
+      "chambresT": "Vastes et lumineuses, chacune avec sa salle de bain ou sa salle d'eau et ses toilettes. Deux toilettes pour les invités au rez-de-chaussée."
+    },
+    "parc": {
+      "titre": "Le parc au fil des saisons",
+      "texte": "14 hectares, dont environ 8 de bois, et une vue à 270° sur la campagne. On s'y promène, on s'allonge sous un arbre ou au bord de la piscine chauffée.",
+      "activites": "Marche, baignade, pétanque, badminton, volley, bains de soleil.",
+      "printemps": "Printemps",
+      "ete": "Été",
+      "automne": "Automne",
+      "soir": "Un soir de juillet"
+    },
+    "aile": {
+      "surtitre": "Le projet",
+      "titre": "L'aile Est devient un lieu de pratique",
+      "texte": "À terme, la majeure partie de l'aile Est accueillera les méditations, les stages, les séminaires et les réceptions.",
+      "rdc": "Rez-de-chaussée, chauffé par le sol",
+      "salle": "Grande salle d'activité",
+      "salleM": "89 m², sol en bois",
+      "cuisine": "Cuisine",
+      "repos": "Salle de repos et tisanerie",
+      "entree": "Entrée",
+      "sanitaires": "Sanitaires et vestiaires",
+      "etage": "À l'étage : deux grands espaces de bureaux ou de salles de réunion.",
+      "attente": "En attendant, l'espace éphémère de 45 m² accueille les méditations.",
+      "plans": "Les plans de l'architecte",
+      "planRdc": "Plan du rez-de-chaussée",
+      "planFacade": "Élévation de la façade",
+      "ouvrir": "ouvrir en grand"
+    },
+    "fin": {
+      "titre": "Venir voir la maison",
+      "texte": "Pour une nuit, une semaine ou une retraite : la maison vous attend.",
+      "sejourner": "Séjourner au château",
+      "ecrire": "Écrire au château"
+    }
+  },
+  "retraites": {
+    "ouverture": {
+      "surtitre": "Retraites silencieuses",
+      "titre": "S'asseoir, se taire, revenir à soi",
+      "texte": "Le château organise ses propres retraites de pleine conscience, en silence, sous la conduite de Johanna. On y pratique ensemble, dans une salle ouverte sur le parc, au milieu de 14 hectares de prés et de bois.",
+      "action": "Être prévenu de la prochaine",
+      "info": "Guidées par Johanna, formée à l'IMA"
+    },
+    "principe": {
+      "titre": "Une retraite à Gandillac",
+      "p1": "Le silence",
+      "p1t": "Les retraites sont silencieuses : on pratique ensemble, sans se parler, et le calme de la maison fait le reste.",
+      "p2": "La pleine conscience",
+      "p2t": "Les méditations sont guidées par Johanna, instructrice formée à l'IMA à la pleine conscience et à la réduction du stress.",
+      "p3": "D'autres voix",
+      "p3t": "Certaines retraites se font avec d'autres instructeurs, et des intervenants extérieurs peuvent y présenter des activités.",
+      "respire": "Respirez avec le cercle",
+      "inspire": "Inspirez",
+      "expire": "Expirez",
+      "pause": "Arrêter le cercle",
+      "reprendre": "Reprendre le cercle"
+    },
+    "ensemble": {
+      "titre": "Le silence, ensemble",
+      "texte": "Assis sur les coussins, debout dans le parc, à table : une retraite silencieuse se vit à plusieurs, chacun à son rythme, sans rien avoir à dire."
+    },
+    "espace": {
+      "titre": "L'espace",
+      "texte": "En attendant la grande salle de l'aile Est, la salle à manger du château se transforme à la demande en salle de méditation.",
+      "f1": "45 m²",
+      "f1l": "environ, chauffés par le sol",
+      "f2": "12",
+      "f2l": "personnes environ",
+      "f3": "Fournis",
+      "f3l": "tapis de yoga et coussins de méditation",
+      "f4": "89 m²",
+      "f4l": "la future salle de l'aile Est",
+      "marche": "Marcher lentement dans les prés",
+      "tisane": "La tisanerie de l'aile Est, à venir"
+    },
+    "johanna": {
+      "titre": "Johanna",
+      "role": "Conçoit et guide les retraites",
+      "texte": "Après des études de lettres et un troisième cycle de philosophie, Johanna découvre le zen et la méditation lors d'un séjour à Osaka, il y a une quinzaine d'années. Elle se forme ensuite à l'IMA (Institute of Mindfulness-Based Approaches) à la pleine conscience et à la réduction du stress.",
+      "osaka": "Osaka",
+      "perigord": "Gandillac",
+      "quinze": "une quinzaine d'années"
+    },
+    "agenda": {
+      "titre": "Agenda",
+      "johanna": "Les prochaines retraites de Johanna",
+      "johannaT": "Les dates ne sont pas encore publiées : écrivez pour être prévenu dès qu'elles sont fixées.",
+      "aussi": "Aussi au château",
+      "avec": "{type}, avec {qui}"
+    },
+    "questions": {
+      "titre": "Questions pratiques",
+      "q1": "Qui guide les retraites ?",
+      "r1": "Johanna, instructrice de méditation de pleine conscience formée à l'IMA. Certaines retraites se font avec d'autres instructeurs.",
+      "q2": "Faut-il apporter son matériel ?",
+      "r2": "Non : tapis de yoga et coussins de méditation sont fournis.",
+      "q3": "Où ont lieu les méditations ?",
+      "r3": "Dans l'espace éphémère d'environ 45 m², chauffé par le sol, en attendant la grande salle de 89 m² de l'aile Est.",
+      "q4": "Comment venir ?",
+      "r4": "Une gare TGV est à 40 minutes, un aéroport international à une heure. Le château peut organiser votre transfert.",
+      "q5": "Où trouver les dates et les tarifs ?",
+      "r5": "Dans l'agenda du site, ou en écrivant au château : les dates et les conditions de chaque retraite y sont données."
+    },
+    "prevenu": {
+      "titre": "Être prévenu de la prochaine retraite",
+      "texte": "Laissez votre adresse : Johanna vous écrira quand les dates seront fixées.",
+      "nom": "Nom",
+      "email": "E-mail",
+      "message": "Un mot pour Johanna (facultatif)",
+      "envoyer": "Être prévenu"
+    }
+  },
+  "stage": {
+    "ouverture": {
+      "surtitre": "Organiser un stage ou un séminaire",
+      "titre": "Votre stage au vert",
+      "aujourdhui": "aujourd'hui",
+      "demain": "demain, dans l'aile Est",
+      "texte": "Professeurs qui organisent un stage de pratique, entreprises qui réunissent leurs managers hors des murs : le château vous ouvre ses espaces, son parc et ses chambres.",
+      "action": "Demander vos dates",
+      "info": "Gare TGV à 40 min, transferts possibles"
+    },
+    "pourqui": {
+      "titre": "Ce qu'on y organise",
+      "yoga": "Une semaine de yoga",
+      "yogaT": "Pour les professeurs qui emmènent leurs élèves : la salle, le parc, les repas et les chambres sur place.",
+      "cercle": "Un week-end de cercle de femmes",
+      "cercleT": "Le parc de 14 hectares, ses arbres et ses coins tranquilles pour se retrouver.",
+      "seminaire": "Un séminaire de managers",
+      "seminaireT": "Pour réunir une équipe hors de ses locaux, au calme, à une heure d'un aéroport international."
+    },
+    "formules": {
+      "titre": "Deux formules",
+      "texte": "Choisissez ce que vous voulez porter vous-même.",
+      "f1": "Louer les espaces",
+      "f1t": "Vous louez les espaces du château pour votre stage ou votre séminaire. Le château s'occupe de l'hébergement et des repas des participants.",
+      "f1a": "Espaces de pratique et de réunion",
+      "f1b": "Hébergement des participants",
+      "f1c": "Repas",
+      "f2": "Louer le château entier",
+      "f2t": "Vous louez tout le château et vous gérez vous-même tous les aspects du séjour.",
+      "f2a": "Le logis et ses espaces",
+      "f2b": "Le parc et la piscine en saison",
+      "f2c": "Vous organisez tout",
+      "choisir": "Choisir cette formule",
+      "ici": "Formule choisie"
+    },
+    "lieux": {
+      "titre": "Les lieux",
+      "texte": "Si le château ne suffit pas à loger tout le groupe, plusieurs hébergements sont possibles à proximité.",
+      "l1": "L'espace éphémère",
+      "l1t": "Environ 45 m², une douzaine de personnes, tapis et coussins fournis.",
+      "l2": "La salle à manger",
+      "l2t": "Une grande table sous les tableaux contemporains.",
+      "l3": "La terrasse",
+      "l3t": "Des tables de bois à l'ombre, contre le mur de pierre.",
+      "l4": "Le parc",
+      "l4t": "14 hectares, dont 8 de bois, et une vue à 270°."
+    },
+    "acces": {
+      "titre": "Venir avec un groupe",
+      "gare": "Gare TGV",
+      "gareT": "40 min",
+      "aeroport": "Aéroport international",
+      "aeroportT": "1 h",
+      "transferts": "Le château peut organiser les transferts depuis les gares et les aéroports."
+    },
+    "demande": {
+      "titre": "Demander vos dates",
+      "texte": "Quatre étapes, deux minutes. Johanna et Vincent vous répondent avec les disponibilités et les conditions.",
+      "e1": "Votre projet",
+      "e2": "La formule",
+      "e3": "Dates et groupe",
+      "e4": "Vos coordonnées",
+      "type": "Type de séjour",
+      "tYoga": "Stage de pratique (yoga, méditation…)",
+      "tCercle": "Cercle ou atelier",
+      "tSeminaire": "Séminaire d'entreprise",
+      "tAutre": "Autre projet",
+      "formule": "Formule",
+      "fEspaces": "Louer les espaces (hébergement et repas assurés)",
+      "fChateau": "Louer le château entier",
+      "arrivee": "Arrivée",
+      "depart": "Départ",
+      "participants": "Nombre de participants",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "message": "Votre projet en quelques mots",
+      "suivant": "Étape suivante",
+      "precedent": "Étape précédente",
+      "envoyer": "Envoyer la demande",
+      "recap": "Votre demande",
+      "etape": "Étape"
+    }
+  },
+  "sejour": {
+    "ouverture": {
+      "surtitre": "Séjourner",
+      "titre": "Une nuit, une semaine, le château entier",
+      "prixAvant": "dès",
+      "prix": "115 €",
+      "prixApres": "la nuit",
+      "texte": "Cinq chambres d'hôtes vastes et lumineuses, ou tout le logis pour vous et vos proches, jusqu'à 15 personnes, avec la piscine chauffée et le domaine.",
+      "action": "Réserver",
+      "info": "Chambres d'hôtes dès 115 € la nuit"
+    },
+    "chambres": {
+      "titre": "Les chambres d'hôtes",
+      "texte": "Chacune a sa salle de bain ou sa salle d'eau et ses toilettes. Matelas neufs en latex naturel, housses en chanvre bio. Certaines chambres communiquent pour les familles ; un lit d'appoint peut s'ajouter dans chacune.",
+      "prix": "Dès 115 € la nuit",
+      "surfaces": "Les surfaces côte à côte",
+      "reserver": "Réserver cette chambre",
+      "chambre": "Chambre",
+      "pers": "pers."
+    },
+    "services": {
+      "titre": "Pendant votre séjour",
+      "s1": "Petit-déjeuner au choix",
+      "s1t": "Servi au château.",
+      "s2": "Piscine chauffée",
+      "s2t": "Avec ses serviettes, de mai à septembre.",
+      "s3": "Ménage en cours de séjour",
+      "s3t": "Pour les séjours d'une semaine ou plus.",
+      "sup": "En supplément, sur demande",
+      "sup1": "Recharge de voiture électrique, au prix coûtant",
+      "sup2": "Transfert depuis la gare ou l'aéroport",
+      "sup3": "Traiteur ou chef à domicile",
+      "ouvert": "Les chambres d'hôtes sont ouvertes à certaines périodes de l'année : demandez vos dates."
+    },
+    "privatiser": {
+      "surtitre": "Privatiser le château",
+      "titre": "Le château rien que pour vous",
+      "texte": "Une semaine en famille, quelques jours entre amis, un anniversaire : tout le logis du château, avec l'usage exclusif de la piscine (en saison) et du domaine.",
+      "f1": "15",
+      "f1l": "personnes en gîte",
+      "f2": "7",
+      "f2l": "chambres",
+      "f3": "14 ha",
+      "f3l": "de domaine pour vous",
+      "e1": "À la réservation",
+      "e1t": "Acompte de 30 %",
+      "e2": "Un mois avant l'arrivée",
+      "e2t": "Le solde",
+      "e3": "Votre arrivée",
+      "e3t": "Le château est à vous",
+      "caution": "Caution de 1 500 € : chèque non encaissé, virement, ou application si vous n'avez pas de chéquier français."
+    },
+    "reserver": {
+      "titre": "Réserver",
+      "chambre": "Une chambre d'hôtes",
+      "chambreT": "Choisissez votre chambre et vos dates sur la réservation en ligne du château.",
+      "chambreLien": "Réserver en ligne",
+      "chateau": "Le château entier",
+      "chateauT": "Dites-nous vos dates et votre nombre de personnes : Vincent vous répond avec les disponibilités et le tarif.",
+      "arrivee": "Arrivée",
+      "depart": "Départ",
+      "personnes": "Nombre de personnes",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "message": "Votre séjour en quelques mots",
+      "envoyer": "Demander les disponibilités"
+    }
+  },
+  "contact": {
+    "ouverture": {
+      "titre": "Écrire, appeler, venir",
+      "texte": "Johanna et Vincent répondent à vos questions sur les retraites, les stages, les chambres ou la privatisation du château.",
+      "action": "Écrire au château",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "adresse": "Adresse"
+    },
+    "form": {
+      "titre": "Votre message",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "objet": "Objet",
+      "oRetraite": "Une retraite",
+      "oStage": "Un stage ou un séminaire",
+      "oChambre": "Une chambre d'hôtes",
+      "oChateau": "Privatiser le château",
+      "oAutre": "Autre chose",
+      "message": "Message",
+      "envoyer": "Envoyer le message"
+    },
+    "acces": {
+      "titre": "Accès",
+      "texte": "Une gare TGV est à 40 minutes, un aéroport international à une heure. Le château peut organiser votre transfert.",
+      "village": "Saint-Martial-Viveyrol"
+    }
+  }
+}

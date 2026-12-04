@@ -1,0 +1,7 @@
+[
+  { "numero": 1, "m2": 50, "personnes": 2, "lits": "Lit king size ou deux lits simples", "photo": "chambre-1", "alt": "La chambre 1 et ses deux fenêtres sur le parc" },
+  { "numero": 2, "m2": 34, "personnes": 2, "lits": "Lit king size ou deux lits simples", "photo": "chambre-2", "alt": "La chambre 2, son armoire ancienne et sa fenêtre ouverte" },
+  { "numero": 3, "m2": 43, "personnes": 2, "lits": "Lit king size ou deux lits simples", "photo": "chambre-3", "alt": "La chambre 3, armoire en noyer et fenêtre sur les prés" },
+  { "numero": 4, "m2": 54, "personnes": 3, "lits": "Lit king size ou deux lits simples, et un canapé-lit", "photo": "chambre-4", "alt": "La chambre 4, cheminée et fauteuils anciens" },
+  { "numero": 6, "m2": 34, "personnes": 2, "lits": "Lit queen size", "photo": "chambre-6", "alt": "La chambre 6 sous les poutres" }
+]

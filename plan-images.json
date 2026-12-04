@@ -1,0 +1,474 @@
+[
+ {
+  "source": "recu/logo/logo-olive.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Château de Gandillac, ressourcement en Périgord"
+ },
+ {
+  "source": "recu/logo/logo-clair.png",
+  "nom": "logo-clair",
+  "role": "logo",
+  "alt": "Château de Gandillac, ressourcement en Périgord"
+ },
+ {
+  "source": "recu/logo/enso-olive.png",
+  "nom": "enso",
+  "role": "logo",
+  "alt": ""
+ },
+ {
+  "source": "recu/logo/enso-clair.png",
+  "nom": "enso-clair",
+  "role": "logo",
+  "alt": ""
+ },
+ {
+  "source": "recu/site/chateau-gandillac-ressourcement-perigord.jpg",
+  "nom": "accueil-ouverture",
+  "role": "ouverture",
+  "page": "accueil",
+  "alt": "Le château de Gandillac et sa tour au soleil couchant, au bout de la grande pelouse",
+  "mobile": true,
+  "source_mobile": "recu/site/parc-21.jpg",
+  "zone_texte": "bas",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/parc-17.jpg",
+  "nom": "silence",
+  "role": "section-fond",
+  "alt": "La prairie fleurie de marguerites devant les bois du domaine",
+  "mobile": true,
+  "source_mobile": "recu/site/organisez-activites-seminaires.jpg",
+  "zone_texte": "bas",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/agenda-2.jpg",
+  "nom": "offre-retraite",
+  "role": "carte-service",
+  "alt": "La salle de méditation : coussins bleus posés sur le sol clair, grande fenêtre sur le parc",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/salle-manger-2.jpg",
+  "nom": "offre-stage",
+  "role": "carte-service",
+  "alt": "La grande table de la salle à manger, sous les tableaux contemporains",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/chambre-hotes-3.jpg",
+  "nom": "offre-chambres",
+  "role": "carte-service",
+  "alt": "Une chambre d'hôtes, fenêtre ouverte sur la campagne",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/hebergement-chambres-hotes.jpg",
+  "nom": "offre-chateau",
+  "role": "carte-service",
+  "alt": "La piscine chauffée, ses transats et la pergola, devant les dépendances en pierre",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/entree-escalier-monumental.jpg",
+  "nom": "maison-escalier",
+  "role": "galerie",
+  "alt": "Le palier de l'escalier de pierre monumental et sa balustrade",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/salon-2-3.jpg",
+  "nom": "maison-salon2",
+  "role": "galerie",
+  "alt": "Le grand salon et sa cheminée monumentale en pierre du XVIIe siècle",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/salon-1-3.jpg",
+  "nom": "maison-salon1",
+  "role": "galerie",
+  "alt": "Le petit salon aux murs vert olive, piano et canapés",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/cuisine.jpg",
+  "nom": "maison-cuisine",
+  "role": "galerie",
+  "alt": "La cuisine, son cantou en pierre et sa table de ferme",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/espaces-vie-6.jpg",
+  "nom": "maison-tour",
+  "role": "galerie",
+  "alt": "L'escalier en colimaçon de la tour",
+  "beaute": 4,
+  "ratio": "3:4"
+ },
+ {
+  "source": "recu/site/espaces-vie-9.jpg",
+  "nom": "maison-feu",
+  "role": "galerie",
+  "alt": "Un feu de bois dans l'âtre de pierre",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/chambre-1.jpg",
+  "nom": "chambre-1",
+  "role": "galerie",
+  "alt": "La chambre 1 et ses deux fenêtres sur le parc",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/chambre-hotes-2.jpg",
+  "nom": "chambre-2",
+  "role": "galerie",
+  "alt": "La chambre 2, son armoire ancienne et sa fenêtre ouverte",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/chambre-3-4.jpg",
+  "nom": "chambre-3",
+  "role": "galerie",
+  "alt": "La chambre 3, armoire en noyer et fenêtre sur les prés",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/chambre-hotes-4.jpg",
+  "nom": "chambre-4",
+  "role": "galerie",
+  "alt": "La chambre 4, cheminée et fauteuils anciens",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/chambre-hotes-6.jpg",
+  "nom": "chambre-6",
+  "role": "galerie",
+  "alt": "La chambre 6 sous les poutres",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/parc-8.jpg",
+  "nom": "parc-fleurs",
+  "role": "galerie",
+  "alt": "Un arbre en fleurs au printemps sur la pelouse",
+  "beaute": 5,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/parc-13.jpg",
+  "nom": "parc-piscine",
+  "role": "galerie",
+  "alt": "La piscine chauffée et sa pergola, vue sur la campagne",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/parc-22.jpg",
+  "nom": "parc-allee",
+  "role": "galerie",
+  "alt": "L'allée d'arbres du parc à l'ombre",
+  "beaute": 4,
+  "ratio": "16:9"
+ },
+ {
+  "source": "recu/site/parc-11.jpg",
+  "nom": "parc-automne",
+  "role": "galerie",
+  "alt": "Les arbres du parc en automne",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/parc-28.jpg",
+  "nom": "parc-foin",
+  "role": "galerie",
+  "alt": "Une botte de foin dans les prés du domaine",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/parc-18.jpg",
+  "nom": "parc-couchant",
+  "role": "galerie",
+  "alt": "Coucher de soleil orangé sur les bois",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/femme-souriante-chapeau.png",
+  "nom": "johanna",
+  "role": "portrait",
+  "alt": "Johanna, souriante, en chapeau",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/homme-dunes.jpg",
+  "nom": "vincent",
+  "role": "portrait",
+  "alt": "Vincent dans les dunes au soleil couchant",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/agenda-3.jpg",
+  "nom": "nuit",
+  "role": "section-fond",
+  "alt": "La façade du château à la tombée de la nuit, fenêtres allumées",
+  "mobile": true,
+  "zone_texte": "bas",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/parc-36.jpg",
+  "nom": "chateau-ouverture",
+  "role": "ouverture",
+  "page": "le-chateau",
+  "alt": "Le château, sa tour et le hêtre pourpre sous un ciel de nuages",
+  "mobile": true,
+  "source_mobile": "recu/site/espaces-vie-2.jpg",
+  "zone_texte": "bas",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/salle-manger-3.jpg",
+  "nom": "chateau-salle-manger",
+  "role": "galerie",
+  "alt": "La salle à manger, sa grande table et sa fenêtre",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/salon-2-5.jpg",
+  "nom": "chateau-trumeau",
+  "role": "galerie",
+  "alt": "Le trumeau sculpté de la cheminée du grand salon",
+  "beaute": 4,
+  "ratio": "3:4"
+ },
+ {
+  "source": "recu/site/tour-ouest.jpg",
+  "nom": "chateau-tour-ouest",
+  "role": "galerie",
+  "alt": "L'escalier de la tour ouest aux murs ocre",
+  "beaute": 4,
+  "ratio": "3:4"
+ },
+ {
+  "source": "recu/site/cuisine-4.jpg",
+  "nom": "chateau-cuisine",
+  "role": "galerie",
+  "alt": "La cuisine baignée de soleil et sa cheminée",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/projet.png",
+  "nom": "aile-est",
+  "role": "section-fond",
+  "alt": "L'aile Est, longue bâtisse en pierre avant travaux",
+  "mobile": true,
+  "zone_texte": "bas",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/projet-2.jpg",
+  "nom": "aile-est-2",
+  "role": "galerie",
+  "alt": "Le mur de pierre et le porche de l'aile Est",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/site/projet-5.png",
+  "nom": "plan-rdc",
+  "role": "vignette",
+  "alt": "Plan du rez-de-chaussée de l'aile Est par l'architecte",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/projet-7.png",
+  "nom": "plan-facade",
+  "role": "vignette",
+  "alt": "Élévation de la façade de l'aile Est par l'architecte",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/parc-23.jpg",
+  "nom": "parc-vue",
+  "role": "galerie",
+  "alt": "La vue depuis le château sur la cour et la campagne",
+  "beaute": 4,
+  "ratio": "16:10"
+ },
+ {
+  "source": "recu/site/espace-ephemere.jpg",
+  "nom": "retraites-ouverture",
+  "role": "ouverture",
+  "page": "retraites",
+  "alt": "La salle de méditation : coussins bleus en rangs, gong et armoire ancienne",
+  "mobile": true,
+  "zone_texte": "bas",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/espace-ephemere-2.jpg",
+  "nom": "retraites-salle",
+  "role": "galerie",
+  "alt": "Les coussins de méditation posés devant la cheminée",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/agenda.jpg",
+  "nom": "retraites-feu",
+  "role": "galerie",
+  "alt": "Bûches et feu de cheminée",
+  "beaute": 3,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/grok/g-retraite-assise.jpg",
+  "nom": "grok/retraite-assise",
+  "role": "section-fond",
+  "page": "retraites",
+  "emplacement": "Fond de la section « Une journée de silence »",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "consigne_scene": "A small group of five people meditating in silence on navy blue cotton zafu cushions in a tall bright room of an old French limestone manor house, seen entirely from behind, backs straight, shoulders relaxed, soft golden morning light through tall paned windows, pale stone floor, nobody facing the camera",
+  "alt": "Un petit groupe médite en silence sur des coussins bleus, de dos, dans une salle lumineuse"
+ },
+ {
+  "source": "recu/grok/g-marche-prairie.jpg",
+  "nom": "grok/marche-prairie",
+  "role": "galerie",
+  "page": "retraites",
+  "emplacement": "Galerie « Marcher, s'asseoir, écouter »",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "consigne_scene": "Two people doing a slow walking meditation in a meadow full of white daisies at dawn, seen from behind and far away, light mist over the grass, a line of old oak woods behind them, quiet and spacious",
+  "alt": "Deux personnes marchent lentement dans une prairie de marguerites à l'aube"
+ },
+ {
+  "source": "recu/grok/g-tisane.jpg",
+  "nom": "grok/tisane",
+  "role": "vignette",
+  "page": "retraites",
+  "emplacement": "Carte « La tisanerie »",
+  "priorite": "Facultative",
+  "beaute": 4,
+  "consigne_scene": "A simple handmade stoneware cup of herbal tea with a thin wisp of steam on a thick limestone windowsill, a sprig of fresh lemon verbena beside it, soft morning light, green garden blurred outside",
+  "alt": "Une tasse de tisane fumante posée sur un rebord de fenêtre en pierre"
+ },
+ {
+  "source": "recu/site/salle-manger-5.jpg",
+  "nom": "stage-ouverture",
+  "role": "ouverture",
+  "page": "organiser-un-stage",
+  "alt": "La grande salle à manger dressée, ouverte sur le parc",
+  "mobile": true,
+  "zone_texte": "bas",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/g-stage-yoga.jpg",
+  "nom": "grok/stage-yoga",
+  "role": "carte-service",
+  "page": "organiser-un-stage",
+  "emplacement": "Carte « Un stage de pratique »",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "consigne_scene": "A small yoga class of six people on mats in a bright room with old oak floorboards and lime-washed walls, seen from behind in a calm standing pose, tall windows open on green trees, soft natural light",
+  "alt": "Un petit groupe en posture de yoga, de dos, sur un parquet ancien"
+ },
+ {
+  "source": "recu/grok/g-seminaire.jpg",
+  "nom": "grok/seminaire",
+  "role": "carte-service",
+  "page": "organiser-un-stage",
+  "emplacement": "Carte « Un séminaire au vert »",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "consigne_scene": "A small team seminar around a long old wooden farmhouse table in a stone-walled room, notebooks and carafes of water, laptops closed, people seen from behind or softly blurred, a tall window open on a sunny park",
+  "alt": "Une équipe en séminaire autour d'une longue table de bois"
+ },
+ {
+  "source": "recu/grok/g-cercle.jpg",
+  "nom": "grok/cercle",
+  "role": "carte-service",
+  "page": "organiser-un-stage",
+  "emplacement": "Carte « Un week-end en cercle »",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "consigne_scene": "A circle of women sitting on cushions and blankets in the dappled shade of a large old tree on a lawn, seen from a distance and from behind, a teapot and cups in the middle, summer afternoon light",
+  "alt": "Un cercle de femmes assises sur des coussins à l'ombre d'un grand arbre"
+ },
+ {
+  "source": "recu/site/parc-12.jpg",
+  "nom": "stage-terrasse",
+  "role": "galerie",
+  "alt": "La terrasse ombragée, ses tables de bois contre le mur de pierre",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/chambre-4-5.jpg",
+  "nom": "sejourner-ouverture",
+  "role": "ouverture",
+  "page": "sejourner",
+  "alt": "Une chambre lumineuse, tapis ancien et lit fait de frais",
+  "mobile": true,
+  "zone_texte": "bas",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/hebergement-privatisez-gandillac-4.jpg",
+  "nom": "privatiser",
+  "role": "section-fond",
+  "alt": "La table du dîner dressée aux chandelles",
+  "mobile": true,
+  "zone_texte": "bas",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/espaces-vie-4.jpg",
+  "nom": "petit-dejeuner",
+  "role": "galerie",
+  "alt": "Un panier de fruits et de légumes du jardin sur la table",
+  "beaute": 4,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/site/parc-6.jpg",
+  "nom": "contact-ouverture",
+  "role": "ouverture",
+  "page": "contact",
+  "alt": "La clôture de châtaignier et les prés sous les nuages",
+  "mobile": true,
+  "zone_texte": "bas",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/parc-7.jpg",
+  "nom": "page-404",
+  "role": "404",
+  "alt": "Un chemin fauché dans la prairie",
+  "mobile": true,
+  "zone_texte": "bas",
+  "beaute": 4
+ }
+]

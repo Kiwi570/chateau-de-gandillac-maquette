@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page introuvable : château de Gandillac</title>
+<meta name="description" content="Cette page n&#39;existe pas ou plus.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://chateau-de-gandillac-maquette.vercel.app/404">
+<style>:root{--fond:#F4F0E7;--texte:#2B2C1B;--voile-fond:#2B2C1B;--ouverture-fond:#2B2C1B;--menu-fond:#2B2C1B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F4F0E7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Château de Gandillac">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Page introuvable : château de Gandillac">
+<meta property="og:description" content="Cette page n&#39;existe pas ou plus.">
+<meta property="og:url" content="https://chateau-de-gandillac-maquette.vercel.app/404">
+<meta property="og:image" content="https://chateau-de-gandillac-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le château de Gandillac au soleil couchant, au bout de sa grande pelouse">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Château de Gandillac","description":"Château des XVe au XVIIIe siècle en Périgord : retraites silencieuses de méditation, stages et séminaires, chambres d'hôtes et gîte de groupe.","url":"https://www.chateaudegandillac.fr","telephone":"+33607269843","email":"contact@chateaudegandillac.fr","address":{"@type":"PostalAddress","streetAddress":"660 route du Château","postalCode":"24320","addressLocality":"Saint-Martial-Viveyrol","addressCountry":"FR"},"numberOfRooms":5,"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Piscine chauffée","value":true},{"@type":"LocationFeatureSpecification","name":"Parc de 14 hectares","value":true}],"priceRange":"À partir de 115 € la nuit","sameAs":["https://www.instagram.com/chateaudegandillac","https://www.facebook.com/chateaudegandillacOfficiel"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/enso-clair-240.webp" alt="" width="64" height="64"><span data-voile-libelle>Page introuvable</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-enso" data-ouverture-objet><img src="/assets/images/enso-clair-240.webp" alt="" width="240" height="241"></div>
+  <p class="ouverture-nom">Château de Gandillac</p>
+  <p class="ouverture-ligne">Ressourcement en Périgord</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Château de Gandillac" data-libelle="Accueil">
+      <img src="/assets/images/enso-240.webp" alt="" width="38" height="38"><span>Château de Gandillac</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/retraites" data-libelle="Retraites">Retraites</a></li><li><a href="/organiser-un-stage" data-libelle="Organiser un stage">Organiser un stage</a></li><li><a href="/sejourner" data-libelle="Séjourner">Séjourner</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/sejourner#reserver" data-libelle="Séjourner">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/le-chateau" class="menu-lien" data-libelle="Le château">Le château</a></li><li style="--i:2"><a href="/retraites" class="menu-lien" data-libelle="Retraites">Retraites</a></li><li style="--i:3"><a href="/organiser-un-stage" class="menu-lien" data-libelle="Organiser un stage">Organiser un stage</a></li><li style="--i:4"><a href="/sejourner" class="menu-lien" data-libelle="Séjourner">Séjourner</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33607269843">Appeler 06 07 26 98 43</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="introuvable ecran" id="debut">
+  <figure class="media introuvable-media" style="--cadrage:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/page-404-mobile-640.webp 640w, /assets/images/page-404-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/page-404-1280.webp" srcset="/assets/images/page-404-640.webp 640w, /assets/images/page-404-1280.webp 1280w, /assets/images/page-404-1920.webp 1920w" sizes="100vw" alt="Un chemin fauché dans la prairie" width="1280" height="960" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur introuvable-contenu">
+    <svg class="introuvable-chemin" viewBox="0 0 300 120" aria-hidden="true" data-iris-centre><path d="M 10 100 C 70 96, 80 40, 140 52 S 210 98, 240 60 S 262 30, 272 34" pathLength="1" data-effet="chemin"/><circle cx="286" cy="28" r="3"/><circle cx="296" cy="20" r="2"/></svg>
+    <h1 data-anime="lignes">Ce chemin ne mène nulle part</h1>
+    <p data-anime>La page que vous cherchez n&#39;existe pas ou plus. Le parc, lui, est toujours là.</p>
+    <p class="introuvable-actions" data-anime><a href="/" class="bouton" data-libelle="Accueil" data-action-principale>Revenir à la maison</a> <span class="introuvable-info" data-info-cle>06 07 26 98 43</span></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-clair-480.webp" alt="Château de Gandillac" width="480" height="125" loading="lazy">
+      <p>660 route du Château, 24320 Saint-Martial-Viveyrol<br><a href="tel:+33607269843">06 07 26 98 43</a><br><a href="mailto:contact@chateaudegandillac.fr">contact@chateaudegandillac.fr</a></p>
+    </div>
+    <nav aria-label="Le château">
+      <p><strong>Le château</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/retraites" data-libelle="Retraites">Retraites</a></li><li><a href="/organiser-un-stage" data-libelle="Organiser un stage">Organiser un stage</a></li><li><a href="/sejourner" data-libelle="Séjourner">Séjourner</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre le château</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/chateaudegandillac" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.facebook.com/chateaudegandillacOfficiel" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de travail : formulaires et réservations simulés, rien n&#39;est envoyé.</p><p>© 2026 Château de Gandillac</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33607269843">Appeler</a>
+  <a class="bouton" href="/sejourner#reserver" data-libelle="Séjourner">Réserver</a>
+</div>
+</body>
+</html>

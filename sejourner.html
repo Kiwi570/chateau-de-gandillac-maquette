@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Séjourner : chambres d&#39;hôtes et château à privatiser</title>
+<meta name="description" content="Cinq chambres d&#39;hôtes de 34 à 54 m² à partir de 115 € la nuit, ou le château entier pour 15 personnes, piscine chauffée et domaine en exclusivité.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://chateau-de-gandillac-maquette.vercel.app/sejourner">
+<style>:root{--fond:#F4F0E7;--texte:#2B2C1B;--voile-fond:#2B2C1B;--ouverture-fond:#2B2C1B;--menu-fond:#2B2C1B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F4F0E7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Château de Gandillac">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Séjourner : chambres d&#39;hôtes et château à privatiser">
+<meta property="og:description" content="Cinq chambres d&#39;hôtes de 34 à 54 m² à partir de 115 € la nuit, ou le château entier pour 15 personnes, piscine chauffée et domaine en exclusivité.">
+<meta property="og:url" content="https://chateau-de-gandillac-maquette.vercel.app/sejourner">
+<meta property="og:image" content="https://chateau-de-gandillac-maquette.vercel.app/assets/partage/sejourner-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Une chambre lumineuse du château, tapis ancien">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Château de Gandillac","description":"Château des XVe au XVIIIe siècle en Périgord : retraites silencieuses de méditation, stages et séminaires, chambres d'hôtes et gîte de groupe.","url":"https://www.chateaudegandillac.fr","telephone":"+33607269843","email":"contact@chateaudegandillac.fr","address":{"@type":"PostalAddress","streetAddress":"660 route du Château","postalCode":"24320","addressLocality":"Saint-Martial-Viveyrol","addressCountry":"FR"},"numberOfRooms":5,"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Piscine chauffée","value":true},{"@type":"LocationFeatureSpecification","name":"Parc de 14 hectares","value":true}],"priceRange":"À partir de 115 € la nuit","sameAs":["https://www.instagram.com/chateaudegandillac","https://www.facebook.com/chateaudegandillacOfficiel"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/enso-clair-240.webp" alt="" width="64" height="64"><span data-voile-libelle>Séjourner</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-enso" data-ouverture-objet><img src="/assets/images/enso-clair-240.webp" alt="" width="240" height="241"></div>
+  <p class="ouverture-nom">Château de Gandillac</p>
+  <p class="ouverture-ligne">Ressourcement en Périgord</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Château de Gandillac" data-libelle="Accueil">
+      <img src="/assets/images/enso-240.webp" alt="" width="38" height="38"><span>Château de Gandillac</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/retraites" data-libelle="Retraites">Retraites</a></li><li><a href="/organiser-un-stage" data-libelle="Organiser un stage">Organiser un stage</a></li><li><a href="/sejourner" data-libelle="Séjourner" aria-current="page">Séjourner</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/sejourner#reserver" data-libelle="Séjourner">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/le-chateau" class="menu-lien" data-libelle="Le château">Le château</a></li><li style="--i:2"><a href="/retraites" class="menu-lien" data-libelle="Retraites">Retraites</a></li><li style="--i:3"><a href="/organiser-un-stage" class="menu-lien" data-libelle="Organiser un stage">Organiser un stage</a></li><li style="--i:4"><a href="/sejourner" class="menu-lien" data-libelle="Séjourner" aria-current="page">Séjourner</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33607269843">Appeler 06 07 26 98 43</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="sj-ouverture" id="debut">
+  <div class="conteneur sj-grille">
+    <div class="sj-texte">
+      <p class="surtitre" data-anime>Séjourner</p>
+      <h1 data-anime="lignes">Une nuit, une semaine, le château entier</h1>
+      <p class="masque-ecran-bas" data-anime>Cinq chambres d&#39;hôtes vastes et lumineuses, ou tout le logis pour vous et vos proches, jusqu&#39;à 15 personnes, avec la piscine chauffée et le domaine.</p>
+      <p class="sj-actions" data-anime><a class="bouton" href="#reserver" data-action-principale>Réserver</a> <span class="sj-info" data-info-cle>Chambres d&#39;hôtes dès 115 € la nuit</span></p>
+    </div>
+    <div class="sj-visuel">
+      <figure class="media sj-media" data-iris-centre data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/sejourner-ouverture-mobile-640.webp 640w, /assets/images/sejourner-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 900px) 100vw, 46vw">
+    <img src="/assets/images/sejourner-ouverture-1280.webp" srcset="/assets/images/sejourner-ouverture-640.webp 640w, /assets/images/sejourner-ouverture-1280.webp 1280w, /assets/images/sejourner-ouverture-1920.webp 1920w" sizes="(max-width: 900px) 100vw, 46vw" alt="Une chambre lumineuse, tapis ancien et lit fait de frais" width="1280" height="960" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+      <p class="sj-prix" aria-hidden="true"><span>dès</span><strong>115 €</strong><span>la nuit</span></p>
+    </div>
+  </div>
+</section>
+<section class="sj-chambres conteneur" id="chambres">
+  <div class="sj-chambres-tete">
+    <h2 data-anime="lignes">Les chambres d&#39;hôtes</h2>
+    <p data-anime>Chacune a sa salle de bain ou sa salle d&#39;eau et ses toilettes. Matelas neufs en latex naturel, housses en chanvre bio. Certaines chambres communiquent pour les familles ; un lit d&#39;appoint peut s&#39;ajouter dans chacune.</p>
+  </div>
+  <ul class="sj-liste" role="list" data-anime="cascade">
+    <li class="sj-chambre" id="chambre-1">
+      <figure class="media sj-chambre-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-1-1600.webp" srcset="/assets/images/chambre-1-1024.webp 1024w, /assets/images/chambre-1-1168.webp 1168w, /assets/images/chambre-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="La chambre 1 et ses deux fenêtres sur le parc" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="sj-chambre-corps">
+        <h3>Chambre 1</h3>
+        <p class="sj-chambre-chiffres"><span>50 m²</span><span>2 pers.</span></p>
+        <p>Lit king size ou deux lits simples</p>
+        <a class="lien-fleche" href="https://chateau-de-gandillac.amenitiz.io/booking/room" target="_blank" rel="noopener">Réserver cette chambre<span class="visuellement-cache"> 1 (nouvel onglet)</span></a>
+      </div>
+    </li><li class="sj-chambre" id="chambre-2">
+      <figure class="media sj-chambre-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-2-1600.webp" srcset="/assets/images/chambre-2-1024.webp 1024w, /assets/images/chambre-2-1168.webp 1168w, /assets/images/chambre-2-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="La chambre 2, son armoire ancienne et sa fenêtre ouverte" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="sj-chambre-corps">
+        <h3>Chambre 2</h3>
+        <p class="sj-chambre-chiffres"><span>34 m²</span><span>2 pers.</span></p>
+        <p>Lit king size ou deux lits simples</p>
+        <a class="lien-fleche" href="https://chateau-de-gandillac.amenitiz.io/booking/room" target="_blank" rel="noopener">Réserver cette chambre<span class="visuellement-cache"> 2 (nouvel onglet)</span></a>
+      </div>
+    </li><li class="sj-chambre" id="chambre-3">
+      <figure class="media sj-chambre-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-3-1600.webp" srcset="/assets/images/chambre-3-1024.webp 1024w, /assets/images/chambre-3-1168.webp 1168w, /assets/images/chambre-3-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="La chambre 3, armoire en noyer et fenêtre sur les prés" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="sj-chambre-corps">
+        <h3>Chambre 3</h3>
+        <p class="sj-chambre-chiffres"><span>43 m²</span><span>2 pers.</span></p>
+        <p>Lit king size ou deux lits simples</p>
+        <a class="lien-fleche" href="https://chateau-de-gandillac.amenitiz.io/booking/room" target="_blank" rel="noopener">Réserver cette chambre<span class="visuellement-cache"> 3 (nouvel onglet)</span></a>
+      </div>
+    </li><li class="sj-chambre" id="chambre-4">
+      <figure class="media sj-chambre-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-4-1600.webp" srcset="/assets/images/chambre-4-1024.webp 1024w, /assets/images/chambre-4-1168.webp 1168w, /assets/images/chambre-4-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="La chambre 4, cheminée et fauteuils anciens" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="sj-chambre-corps">
+        <h3>Chambre 4</h3>
+        <p class="sj-chambre-chiffres"><span>54 m²</span><span>3 pers.</span></p>
+        <p>Lit king size ou deux lits simples, et un canapé-lit</p>
+        <a class="lien-fleche" href="https://chateau-de-gandillac.amenitiz.io/booking/room" target="_blank" rel="noopener">Réserver cette chambre<span class="visuellement-cache"> 4 (nouvel onglet)</span></a>
+      </div>
+    </li><li class="sj-chambre" id="chambre-6">
+      <figure class="media sj-chambre-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-6-1600.webp" srcset="/assets/images/chambre-6-1024.webp 1024w, /assets/images/chambre-6-1168.webp 1168w, /assets/images/chambre-6-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="La chambre 6 sous les poutres" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="sj-chambre-corps">
+        <h3>Chambre 6</h3>
+        <p class="sj-chambre-chiffres"><span>34 m²</span><span>2 pers.</span></p>
+        <p>Lit queen size</p>
+        <a class="lien-fleche" href="https://chateau-de-gandillac.amenitiz.io/booking/room" target="_blank" rel="noopener">Réserver cette chambre<span class="visuellement-cache"> 6 (nouvel onglet)</span></a>
+      </div>
+    </li>
+  </ul>
+  <figure class="surfaces">
+    <figcaption class="surtitre">Les surfaces côte à côte</figcaption>
+    <ul role="list">
+      <li><span class="surface-nom">Chambre 1</span><span class="surface-barre"><span style="--l:0.926" data-effet="barres"></span></span><span class="surface-m2">50 m²</span></li><li><span class="surface-nom">Chambre 2</span><span class="surface-barre"><span style="--l:0.630" data-effet="barres"></span></span><span class="surface-m2">34 m²</span></li><li><span class="surface-nom">Chambre 3</span><span class="surface-barre"><span style="--l:0.796" data-effet="barres"></span></span><span class="surface-m2">43 m²</span></li><li><span class="surface-nom">Chambre 4</span><span class="surface-barre"><span style="--l:1.000" data-effet="barres"></span></span><span class="surface-m2">54 m²</span></li><li><span class="surface-nom">Chambre 6</span><span class="surface-barre"><span style="--l:0.630" data-effet="barres"></span></span><span class="surface-m2">34 m²</span></li>
+    </ul>
+  </figure>
+</section>
+<section class="services" id="services">
+  <div class="conteneur services-grille">
+    <figure class="media services-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/petit-dejeuner-1600.webp" srcset="/assets/images/petit-dejeuner-1024.webp 1024w, /assets/images/petit-dejeuner-1168.webp 1168w, /assets/images/petit-dejeuner-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Un panier de fruits et de légumes du jardin sur la table" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Pendant votre séjour</h2>
+      <dl class="services-liste" data-anime="cascade">
+        <div><dt>Petit-déjeuner au choix</dt><dd>Servi au château.</dd></div><div><dt>Piscine chauffée</dt><dd>Avec ses serviettes, de mai à septembre.</dd></div><div><dt>Ménage en cours de séjour</dt><dd>Pour les séjours d&#39;une semaine ou plus.</dd></div>
+      </dl>
+      <p class="surtitre">En supplément, sur demande</p>
+      <ul class="services-sup" role="list" data-anime="cascade"><li>Recharge de voiture électrique, au prix coûtant</li><li>Transfert depuis la gare ou l&#39;aéroport</li><li>Traiteur ou chef à domicile</li></ul>
+      <p class="services-ouvert" data-anime>Les chambres d&#39;hôtes sont ouvertes à certaines périodes de l&#39;année : demandez vos dates.</p>
+    </div>
+  </div>
+</section>
+<section class="privatiser" id="privatiser">
+  <figure class="media privatiser-media" data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/privatiser-mobile-640.webp 640w, /assets/images/privatiser-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/privatiser-1280.webp" srcset="/assets/images/privatiser-640.webp 640w, /assets/images/privatiser-1280.webp 1280w, /assets/images/privatiser-1920.webp 1920w, /assets/images/privatiser-2560.webp 2560w" sizes="100vw" alt="La table du dîner dressée aux chandelles" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur privatiser-contenu">
+    <p class="surtitre">Privatiser le château</p>
+    <h2 data-anime="lignes">Le château rien que pour vous</h2>
+    <p class="privatiser-texte" data-anime>Une semaine en famille, quelques jours entre amis, un anniversaire : tout le logis du château, avec l&#39;usage exclusif de la piscine (en saison) et du domaine.</p>
+    <dl class="privatiser-faits" data-anime="cascade">
+      <div><dt>15</dt><dd>personnes en gîte</dd></div><div><dt>7</dt><dd>chambres</dd></div><div><dt>14 ha</dt><dd>de domaine pour vous</dd></div>
+    </dl>
+    <ol class="echeancier" data-echeancier>
+      <li class="echeancier-ligne" aria-hidden="true"><span data-effet="echeancier"></span></li>
+      <li class="echeance" style="--i:1"><span class="echeance-quand">À la réservation</span><strong>Acompte de 30 %</strong></li><li class="echeance" style="--i:2"><span class="echeance-quand">Un mois avant l&#39;arrivée</span><strong>Le solde</strong></li><li class="echeance" style="--i:3"><span class="echeance-quand">Votre arrivée</span><strong>Le château est à vous</strong></li>
+    </ol>
+    <p class="privatiser-caution" data-anime>Caution de 1 500 € : chèque non encaissé, virement, ou application si vous n&#39;avez pas de chéquier français.</p>
+    <p><a class="bouton bouton--clair" href="#reserver">Demander les disponibilités</a></p>
+  </div>
+</section>
+<section class="reserver conteneur" id="reserver">
+  <h2 data-anime="lignes">Réserver</h2>
+  <div class="reserver-grille">
+    <article class="reserver-carte">
+      <h3>Une chambre d&#39;hôtes</h3>
+      <p>Choisissez votre chambre et vos dates sur la réservation en ligne du château.</p>
+      <p class="reserver-prix">Dès 115 € la nuit</p>
+      <p><a class="bouton" href="https://chateau-de-gandillac.amenitiz.io/booking/room" target="_blank" rel="noopener">Réserver en ligne<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    </article>
+    <form data-formulaire class="formulaire reserver-carte" action="#" novalidate>
+      <h3>Le château entier</h3>
+      <p>Dites-nous vos dates et votre nombre de personnes : Vincent vous répond avec les disponibilités et le tarif.</p>
+      <input type="hidden" name="formule" value="chateau">
+      <div class="champs-ligne">
+        <div class="champ"><label for="r-arrivee">Arrivée</label><input id="r-arrivee" name="arrivee" type="date"></div>
+        <div class="champ"><label for="r-depart">Départ</label><input id="r-depart" name="depart" type="date"></div>
+      </div>
+      <div class="champ"><label for="r-nb">Nombre de personnes</label><input id="r-nb" name="personnes" type="number" min="1" max="15" inputmode="numeric"></div>
+      <div class="champ"><label for="r-nom">Nom</label><input id="r-nom" name="nom" autocomplete="name" required></div>
+      <div class="champ"><label for="r-email">E-mail</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="champ"><label for="r-message">Votre séjour en quelques mots</label><textarea id="r-message" name="message" rows="3"></textarea></div>
+      <p class="formulaire-donnees">Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.</p>
+      <p><button class="bouton" type="submit">Demander les disponibilités</button></p>
+      <p data-message-envoi aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-clair-480.webp" alt="Château de Gandillac" width="480" height="125" loading="lazy">
+      <p>660 route du Château, 24320 Saint-Martial-Viveyrol<br><a href="tel:+33607269843">06 07 26 98 43</a><br><a href="mailto:contact@chateaudegandillac.fr">contact@chateaudegandillac.fr</a></p>
+    </div>
+    <nav aria-label="Le château">
+      <p><strong>Le château</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/retraites" data-libelle="Retraites">Retraites</a></li><li><a href="/organiser-un-stage" data-libelle="Organiser un stage">Organiser un stage</a></li><li><a href="/sejourner" data-libelle="Séjourner" aria-current="page">Séjourner</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre le château</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/chateaudegandillac" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.facebook.com/chateaudegandillacOfficiel" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de travail : formulaires et réservations simulés, rien n&#39;est envoyé.</p><p>© 2026 Château de Gandillac</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33607269843">Appeler</a>
+  <a class="bouton" href="/sejourner#reserver" data-libelle="Séjourner">Réserver</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,227 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "plein",
+      "image": "accueil-ouverture-1280.webp",
+      "poids": 115652,
+      "sujet": {
+        "x": 239,
+        "y": 52,
+        "l": 478,
+        "h": 247
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 468,
+          "l": 597,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 547,
+          "l": 597,
+          "h": 35
+        },
+        {
+          "x": 890,
+          "y": 518,
+          "l": 246,
+          "h": 64
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "contact-ouverture-1280.webp",
+      "poids": 119871,
+      "sujet": {
+        "x": 654,
+        "y": 297,
+        "l": 494,
+        "h": 176
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 45,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "le-chateau",
+      "langue": "fr",
+      "fichier": "assets/partage/le-chateau-fr.jpg",
+      "gabarit": "plein",
+      "image": "chateau-ouverture-1280.webp",
+      "poids": 156808,
+      "sujet": {
+        "x": 397,
+        "y": 148,
+        "l": 251,
+        "h": 180
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 468,
+          "l": 484,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 547,
+          "l": 484,
+          "h": 35
+        },
+        {
+          "x": 890,
+          "y": 518,
+          "l": 246,
+          "h": 64
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "organiser-un-stage",
+      "langue": "fr",
+      "fichier": "assets/partage/organiser-un-stage-fr.jpg",
+      "gabarit": "droite",
+      "image": "stage-ouverture-1280.webp",
+      "poids": 74338,
+      "sujet": {
+        "x": 710,
+        "y": 185,
+        "l": 383,
+        "h": 148
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "retraites",
+      "langue": "fr",
+      "fichier": "assets/partage/retraites-fr.jpg",
+      "gabarit": "droite",
+      "image": "retraites-ouverture-1280.webp",
+      "poids": 72645,
+      "sujet": {
+        "x": 600,
+        "y": 3,
+        "l": 600,
+        "h": 546
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "sejourner",
+      "langue": "fr",
+      "fichier": "assets/partage/sejourner-fr.jpg",
+      "gabarit": "droite",
+      "image": "sejourner-ouverture-1280.webp",
+      "poids": 99827,
+      "sujet": {
+        "x": 600,
+        "y": 257,
+        "l": 393,
+        "h": 139
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

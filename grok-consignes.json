@@ -1,0 +1,96 @@
+{
+  "client": "Château de Gandillac",
+  "activite": "bien-être",
+  "direction": "Le silence se fait",
+  "date": "2026-12-03T18:48:14.857Z",
+  "images": [
+    {
+      "nom": "g-retraite-assise",
+      "fichier": "g-retraite-assise.jpg",
+      "page": "retraites",
+      "emplacement": "Fond de la section « Une journée de silence »",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "A small group of five people meditating in silence on navy blue cotton zafu cushions in a tall bright room of an old French limestone manor house, seen entirely from behind, backs straight, shoulders relaxed, soft golden morning light through tall paned windows, pale stone floor, nobody facing the camera. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, quiet, unhurried, warm and natural, a lived-in old French country manor in Périgord mood, palette of lime-washed walls, blond limestone, warm terracotta floor tiles, soft olive green, deep summer greens of old trees, soft golden morning light, tactile blond limestone, lime plaster, old oak floorboards, natural linen, navy blue cotton meditation cushions, set in a 15th to 18th century limestone manor house in the green rolling countryside of the Dordogne, France, surrounded by 14 hectares of meadows and woods on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "g-marche-prairie",
+      "fichier": "g-marche-prairie.jpg",
+      "page": "retraites",
+      "emplacement": "Galerie « Marcher, s'asseoir, écouter »",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "Two people doing a slow walking meditation in a meadow full of white daisies at dawn, seen from behind and far away, light mist over the grass, a line of old oak woods behind them, quiet and spacious. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet, unhurried, warm and natural, a lived-in old French country manor in Périgord mood, palette of lime-washed walls, blond limestone, warm terracotta floor tiles, soft olive green, deep summer greens of old trees, soft golden morning light, tactile blond limestone, lime plaster, old oak floorboards, natural linen, navy blue cotton meditation cushions, set in a 15th to 18th century limestone manor house in the green rolling countryside of the Dordogne, France, surrounded by 14 hectares of meadows and woods on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "g-tisane",
+      "fichier": "g-tisane.jpg",
+      "page": "retraites",
+      "emplacement": "Carte « La tisanerie »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Facultative",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A simple handmade stoneware cup of herbal tea with a thin wisp of steam on a thick limestone windowsill, a sprig of fresh lemon verbena beside it, soft morning light, green garden blurred outside. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet, unhurried, warm and natural, a lived-in old French country manor in Périgord mood, palette of lime-washed walls, blond limestone, warm terracotta floor tiles, soft olive green, deep summer greens of old trees, soft golden morning light, tactile blond limestone, lime plaster, old oak floorboards, natural linen, navy blue cotton meditation cushions, set in a 15th to 18th century limestone manor house in the green rolling countryside of the Dordogne, France, surrounded by 14 hectares of meadows and woods on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "g-stage-yoga",
+      "fichier": "g-stage-yoga.jpg",
+      "page": "organiser-un-stage",
+      "emplacement": "Carte « Un stage de pratique »",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "A small yoga class of six people on mats in a bright room with old oak floorboards and lime-washed walls, seen from behind in a calm standing pose, tall windows open on green trees, soft natural light. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet, unhurried, warm and natural, a lived-in old French country manor in Périgord mood, palette of lime-washed walls, blond limestone, warm terracotta floor tiles, soft olive green, deep summer greens of old trees, soft golden morning light, tactile blond limestone, lime plaster, old oak floorboards, natural linen, navy blue cotton meditation cushions, set in a 15th to 18th century limestone manor house in the green rolling countryside of the Dordogne, France, surrounded by 14 hectares of meadows and woods on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "g-seminaire",
+      "fichier": "g-seminaire.jpg",
+      "page": "organiser-un-stage",
+      "emplacement": "Carte « Un séminaire au vert »",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans",
+        "texte parasite",
+        "visages"
+      ],
+      "consigne": "A small team seminar around a long old wooden farmhouse table in a stone-walled room, notebooks and carafes of water, laptops closed, people seen from behind or softly blurred, a tall window open on a sunny park. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet, unhurried, warm and natural, a lived-in old French country manor in Périgord mood, palette of lime-washed walls, blond limestone, warm terracotta floor tiles, soft olive green, deep summer greens of old trees, soft golden morning light, tactile blond limestone, lime plaster, old oak floorboards, natural linen, navy blue cotton meditation cushions, set in a 15th to 18th century limestone manor house in the green rolling countryside of the Dordogne, France, surrounded by 14 hectares of meadows and woods on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "g-cercle",
+      "fichier": "g-cercle.jpg",
+      "page": "organiser-un-stage",
+      "emplacement": "Carte « Un week-end en cercle »",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A circle of women sitting on cushions and blankets in the dappled shade of a large old tree on a lawn, seen from a distance and from behind, a teapot and cups in the middle, summer afternoon light. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet, unhurried, warm and natural, a lived-in old French country manor in Périgord mood, palette of lime-washed walls, blond limestone, warm terracotta floor tiles, soft olive green, deep summer greens of old trees, soft golden morning light, tactile blond limestone, lime plaster, old oak floorboards, natural linen, navy blue cotton meditation cushions, set in a 15th to 18th century limestone manor house in the green rolling countryside of the Dordogne, France, surrounded by 14 hectares of meadows and woods on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}
