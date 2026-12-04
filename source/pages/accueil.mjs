@@ -52,7 +52,7 @@ export default (c) => {
     <p data-anime>${c.t('accueil.venir.texte')}</p>
   </div>
   <div class="venir-defile" role="region" tabindex="0" aria-label="${c.s('accueil.venir.titre')}">
-  <ul class="conteneur venir-cartes" data-anime="cascade" role="list">
+  <ul class="conteneur venir-cartes" data-anime="cascade" data-galerie role="list">
     ${cartes.map((k) => html`<li class="venir-carte">
       ${c.media({ nom: k.img, alt: alt(k.img), classe: 'venir-media', sizes: '(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 25vw', ratio: '4 / 3' })}
       <div class="venir-corps">
@@ -164,7 +164,7 @@ export default (c) => {
     </div>
   </div>
   <div class="parc-bande" data-parc-bande role="region" tabindex="0" aria-label="${c.s('accueil.parc.titre')}">
-    <div class="parc-piste">
+    <div class="parc-piste" data-galerie data-effet="parc-bande">
       ${parc.map((n) => c.media({ nom: n, alt: alt(n), classe: 'parc-media', sizes: '(max-width: 760px) 70vw, 30vw' }))}
     </div>
   </div>

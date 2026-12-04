@@ -65,7 +65,7 @@ export default (c) => {
   </div>
   <div class="conteneur pieces-grille">
     <ol class="pieces-liste">
-      ${pieces.map((pc, i) => html`<li class="piece" data-piece="${i}">
+      ${pieces.map((pc, i) => html`<li class="piece" data-piece="${i}" data-nom="${c.s(p(pc.k))}">
         ${c.media({ nom: pc.nom, alt: alt(pc.nom), classe: 'piece-media', sizes: '(max-width: 900px) 100vw, 1px', ratio: '4 / 3' })}
         <h3>${c.t(p(pc.k))}</h3>
         <p>${c.t(p(pc.k + 'T'))}</p>
@@ -73,6 +73,7 @@ export default (c) => {
     </ol>
     <div class="pieces-vue" aria-hidden="true">
       <div class="pieces-cadre" data-effet="pieces">
+        <p class="pieces-legende"><strong><span data-piece-num>01</span> / ${String(pieces.length).padStart(2, '0')}</strong><span data-piece-nom>${c.t(p(pieces[0].k))}</span></p>
         ${pieces.map((pc, i) => html`<img src="/assets/images/${pc.nom}-1024.webp" alt="" width="1024" height="768" loading="lazy" decoding="async" class="${i === 0 ? 'est-active' : ''}" data-vue="${i}" style="object-position:${(img[pc.nom] && img[pc.nom].cadrage) || '50% 50%'}">`)}
       </div>
     </div>

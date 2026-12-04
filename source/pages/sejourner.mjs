@@ -88,6 +88,7 @@ export default (c) => {
   <h2 data-anime="lignes">${c.t(s('reserver.titre'))}</h2>
   <div class="reserver-grille">
     <article class="reserver-carte">
+      ${c.media({ nom: 'offre-chambres', alt: alt('offre-chambres'), cadrage: '36% 57%', classe: 'reserver-media', sizes: '(max-width: 900px) 92vw, 36vw', ratio: '16 / 10', attrs: 'data-fx="zoom" data-fx-force="6"' })}
       <h3>${c.t(s('reserver.chambre'))}</h3>
       <p>${c.t(s('reserver.chambreT'))}</p>
       <p class="reserver-prix">${c.t(s('chambres.prix'))}</p>

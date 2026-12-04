@@ -1,173 +1,240 @@
 {
-  "projet": "chateau-de-gandillac-maquette",
-  "client": "Château de Gandillac",
-  "siteActuel": "https://www.chateaudegandillac.fr",
-  "versions": [
+ "projet": "chateau-de-gandillac-maquette",
+ "client": "Château de Gandillac",
+ "siteActuel": "https://www.chateaudegandillac.fr",
+ "versions": [
+  {
+   "version": 1,
+   "skill": "v11.2.1",
+   "perimetre": [
+    "accueil",
+    "le-chateau",
+    "retraites",
+    "organiser-un-stage",
+    "sejourner",
+    "contact",
+    "404"
+   ],
+   "etapes": [
     {
-      "version": 1,
-      "skill": "v11.2.1",
-      "perimetre": [
-        "accueil",
-        "le-chateau",
-        "retraites",
-        "organiser-un-stage",
-        "sejourner",
-        "contact",
-        "404"
-      ],
-      "etapes": [
-        {
-          "etape": "analyse, bibliothèque et questions",
-          "budget": 15,
-          "debut": "2026-12-03T19:34:00+01:00",
-          "fin": "2026-12-03T19:44:30+01:00"
-        },
-        {
-          "etape": "plans, images du site et document Grok",
-          "budget": 5,
-          "debut": "2026-12-03T19:45:30+01:00",
-          "fin": "2026-12-03T19:50:00+01:00"
-        },
-        {
-          "etape": "construction : le moment de l'accueil",
-          "budget": 15,
-          "debut": "2026-12-03T19:51:00+01:00",
-          "fin": "2026-12-03T19:59:00+01:00"
-        },
-        {
-          "etape": "construction : reste de l'accueil",
-          "budget": 20,
-          "debut": "2026-12-03T19:59:00+01:00",
-          "fin": "2026-12-03T20:04:00+01:00"
-        },
-        {
-          "etape": "construction : petites animations de l'accueil",
-          "budget": 5,
-          "debut": "2026-12-03T20:04:00+01:00",
-          "fin": "2026-12-03T20:05:00+01:00"
-        },
-        {
-          "etape": "aperçu de l'accueil en films (attente de la réponse notée à part)",
-          "budget": 5,
-          "debut": "2026-12-03T20:05:00+01:00",
-          "fin": "2026-12-03T20:10:00+01:00"
-        },
-        {
-          "etape": "construction : pages d'onglet",
-          "budget": 20,
-          "debut": "2026-12-03T20:06:00+01:00",
-          "fin": "2026-12-03T20:21:00+01:00"
-        },
-        {
-          "etape": "construction : contact et page de catégorie",
-          "budget": 10,
-          "debut": "2026-12-03T20:12:00+01:00",
-          "fin": "2026-12-03T20:21:00+01:00"
-        },
-        {
-          "etape": "audit, regard neuf et corrections",
-          "budget": 40,
-          "debut": "2026-12-03T20:22:00+01:00",
-          "fin": "2026-12-03T21:03:00+01:00"
-        },
-        {
-          "etape": "livraison",
-          "budget": 5,
-          "debut": "2026-12-03T21:03:00+01:00",
-          "fin": "2026-12-03T21:08:00+01:00"
-        }
-      ],
-      "attentes": [
-        {
-          "pour": "images du site (zip reçu pendant l'analyse)",
-          "debut": "2026-12-03T19:36:00+01:00",
-          "fin": "2026-12-03T19:41:00+01:00"
-        },
-        {
-          "pour": "réponses aux questions",
-          "debut": "2026-12-03T19:44:30+01:00",
-          "fin": "2026-12-03T19:45:30+01:00"
-        },
-        {
-          "pour": "images Grok",
-          "debut": "2026-12-03T19:50:00+01:00",
-          "fin": "2026-12-03T19:57:00+01:00"
-        },
-        {
-          "pour": "réponse à l'aperçu de l'accueil",
-          "debut": "2026-12-03T20:10:00+01:00",
-          "fin": "2026-12-03T20:17:00+01:00"
-        }
-      ],
-      "allersRetours": 1,
-      "modules": [],
-      "moment": {
-        "famille": "la matière vivante (réactif à la vitesse)",
-        "phrase": "Le visiteur fait défiler : la grande photo de la prairie s'agite avec son mouvement ; dès qu'il s'arrête, elle se pose, nette, et l'ensō se referme. Il comprend ce qu'est une retraite silencieuse ici : guidée par Johanna (IMA), salle de 45 m² pour une douzaine de personnes, coussins et tapis fournis, 14 ha autour. Il peut ensuite écrire à Johanna ou voir l'agenda.",
-        "forme": "scène collante (175svh), WebGL réactif à la vitesse",
-        "minutes": 8
-      },
-      "wouhaou": null,
-      "audit": {
-        "niveau": "standard + passe des formats (complet : mesures, écran)",
-        "echecsPremierPassage": 28,
-        "passes": 4,
-        "minutesDePasses": 44,
-        "relances": 2,
-        "corrections": [
-          "lignes du titre d'accueil : clip-path au lieu d'overflow (texte coupé)",
-          "titres d'affichage : espace sous les surtitres et interligne des grands chiffres (chevauchements)",
-          "404 et contact : premier écran resserré sur les écrans bas",
-          "contact : liens de 44 px",
-          "formulaire en étapes : fieldset min-width 0 (débordement à 320 px)",
-          "moment : WebGL allégé (densité 0,55, 5 lectures) pour la fluidité",
-          "mention « Illustration générée » à 13 px",
-          "lieu de l'accueil sur une pastille sombre (contraste sur photo)"
-        ]
-      },
-      "effetsRetires": [],
-      "notes": "Moment construit en 8 min (scène collante WebGL réactive à la vitesse). Images Grok reçues pendant la construction du moment ; un faux texte effacé sur g-retraite-assise."
+     "etape": "analyse, bibliothèque et questions",
+     "budget": 15,
+     "debut": "2026-12-03T19:34:00+01:00",
+     "fin": "2026-12-03T19:44:30+01:00"
     },
     {
-      "version": 2,
-      "skill": "v11.2.1",
-      "perimetre": [
-        "accueil"
-      ],
-      "etapes": [
-        {
-          "etape": "retouche : rangée des chambres qui défile au défilement",
-          "budget": 10,
-          "debut": "2026-12-04T12:48:00+01:00",
-          "fin": "2026-12-04T12:50:00+01:00"
-        },
-        {
-          "etape": "audit ciblé (accueil)",
-          "budget": 10,
-          "debut": "2026-12-04T12:50:00+01:00",
-          "fin": "2026-12-04T12:56:00+01:00"
-        },
-        {
-          "etape": "livraison",
-          "budget": 5,
-          "debut": "2026-12-04T12:56:00+01:00",
-          "fin": "2026-12-04T12:58:00+01:00"
-        }
-      ],
-      "attentes": [],
-      "allersRetours": 1,
-      "modules": [],
-      "wouhaou": null,
-      "audit": {
-        "niveau": "standard ciblé sur /",
-        "echecsPremierPassage": 0,
-        "passes": 1,
-        "minutesDePasses": 6,
-        "relances": 0,
-        "corrections": []
-      },
-      "effetsRetires": [],
-      "notes": "Demande de l'utilisateur : la rangée des chambres de l'accueil défile toute seule vers la droite pendant le défilement vertical (scrub sans épinglage, comme la bande du parc)."
+     "etape": "plans, images du site et document Grok",
+     "budget": 5,
+     "debut": "2026-12-03T19:45:30+01:00",
+     "fin": "2026-12-03T19:50:00+01:00"
+    },
+    {
+     "etape": "construction : le moment de l'accueil",
+     "budget": 15,
+     "debut": "2026-12-03T19:51:00+01:00",
+     "fin": "2026-12-03T19:59:00+01:00"
+    },
+    {
+     "etape": "construction : reste de l'accueil",
+     "budget": 20,
+     "debut": "2026-12-03T19:59:00+01:00",
+     "fin": "2026-12-03T20:04:00+01:00"
+    },
+    {
+     "etape": "construction : petites animations de l'accueil",
+     "budget": 5,
+     "debut": "2026-12-03T20:04:00+01:00",
+     "fin": "2026-12-03T20:05:00+01:00"
+    },
+    {
+     "etape": "aperçu de l'accueil en films (attente de la réponse notée à part)",
+     "budget": 5,
+     "debut": "2026-12-03T20:05:00+01:00",
+     "fin": "2026-12-03T20:10:00+01:00"
+    },
+    {
+     "etape": "construction : pages d'onglet",
+     "budget": 20,
+     "debut": "2026-12-03T20:06:00+01:00",
+     "fin": "2026-12-03T20:21:00+01:00"
+    },
+    {
+     "etape": "construction : contact et page de catégorie",
+     "budget": 10,
+     "debut": "2026-12-03T20:12:00+01:00",
+     "fin": "2026-12-03T20:21:00+01:00"
+    },
+    {
+     "etape": "audit, regard neuf et corrections",
+     "budget": 40,
+     "debut": "2026-12-03T20:22:00+01:00",
+     "fin": "2026-12-03T21:03:00+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-12-03T21:03:00+01:00",
+     "fin": "2026-12-03T21:08:00+01:00"
     }
-  ]
+   ],
+   "attentes": [
+    {
+     "pour": "images du site (zip reçu pendant l'analyse)",
+     "debut": "2026-12-03T19:36:00+01:00",
+     "fin": "2026-12-03T19:41:00+01:00"
+    },
+    {
+     "pour": "réponses aux questions",
+     "debut": "2026-12-03T19:44:30+01:00",
+     "fin": "2026-12-03T19:45:30+01:00"
+    },
+    {
+     "pour": "images Grok",
+     "debut": "2026-12-03T19:50:00+01:00",
+     "fin": "2026-12-03T19:57:00+01:00"
+    },
+    {
+     "pour": "réponse à l'aperçu de l'accueil",
+     "debut": "2026-12-03T20:10:00+01:00",
+     "fin": "2026-12-03T20:17:00+01:00"
+    }
+   ],
+   "allersRetours": 1,
+   "modules": [],
+   "moment": {
+    "famille": "la matière vivante (réactif à la vitesse)",
+    "phrase": "Le visiteur fait défiler : la grande photo de la prairie s'agite avec son mouvement ; dès qu'il s'arrête, elle se pose, nette, et l'ensō se referme. Il comprend ce qu'est une retraite silencieuse ici : guidée par Johanna (IMA), salle de 45 m² pour une douzaine de personnes, coussins et tapis fournis, 14 ha autour. Il peut ensuite écrire à Johanna ou voir l'agenda.",
+    "forme": "scène collante (175svh), WebGL réactif à la vitesse",
+    "minutes": 8
+   },
+   "wouhaou": null,
+   "audit": {
+    "niveau": "standard + passe des formats (complet : mesures, écran)",
+    "echecsPremierPassage": 28,
+    "passes": 4,
+    "minutesDePasses": 44,
+    "relances": 2,
+    "corrections": [
+     "lignes du titre d'accueil : clip-path au lieu d'overflow (texte coupé)",
+     "titres d'affichage : espace sous les surtitres et interligne des grands chiffres (chevauchements)",
+     "404 et contact : premier écran resserré sur les écrans bas",
+     "contact : liens de 44 px",
+     "formulaire en étapes : fieldset min-width 0 (débordement à 320 px)",
+     "moment : WebGL allégé (densité 0,55, 5 lectures) pour la fluidité",
+     "mention « Illustration générée » à 13 px",
+     "lieu de l'accueil sur une pastille sombre (contraste sur photo)"
+    ]
+   },
+   "effetsRetires": [],
+   "notes": "Moment construit en 8 min (scène collante WebGL réactive à la vitesse). Images Grok reçues pendant la construction du moment ; un faux texte effacé sur g-retraite-assise."
+  },
+  {
+   "version": 2,
+   "skill": "v11.2.1",
+   "perimetre": [
+    "accueil"
+   ],
+   "etapes": [
+    {
+     "etape": "retouche : rangée des chambres qui défile au défilement",
+     "budget": 10,
+     "debut": "2026-12-04T12:48:00+01:00",
+     "fin": "2026-12-04T12:50:00+01:00"
+    },
+    {
+     "etape": "audit ciblé (accueil)",
+     "budget": 10,
+     "debut": "2026-12-04T12:50:00+01:00",
+     "fin": "2026-12-04T12:56:00+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-12-04T12:56:00+01:00",
+     "fin": "2026-12-04T12:58:00+01:00"
+    }
+   ],
+   "attentes": [],
+   "allersRetours": 1,
+   "modules": [],
+   "wouhaou": null,
+   "audit": {
+    "niveau": "standard ciblé sur /",
+    "echecsPremierPassage": 0,
+    "passes": 1,
+    "minutesDePasses": 6,
+    "relances": 0,
+    "corrections": []
+   },
+   "effetsRetires": [],
+   "notes": "Demande de l'utilisateur : la rangée des chambres de l'accueil défile toute seule vers la droite pendant le défilement vertical (scrub sans épinglage, comme la bande du parc)."
+  },
+  {
+   "version": 3,
+   "skill": "v11.2.1",
+   "perimetre": [
+    "accueil",
+    "le-chateau",
+    "retraites",
+    "organiser-un-stage",
+    "sejourner",
+    "contact",
+    "404"
+   ],
+   "etapes": [
+    {
+     "etape": "revue complète de l'expérience (parcours, organisation, visuels, animations)",
+     "budget": 15,
+     "debut": "2026-12-04T12:59:00+01:00",
+     "fin": "2026-12-04T13:04:00+01:00"
+    },
+    {
+     "etape": "corrections de la revue",
+     "budget": 20,
+     "debut": "2026-12-04T13:04:00+01:00",
+     "fin": "2026-12-04T13:06:00+01:00"
+    },
+    {
+     "etape": "audit complet",
+     "budget": 45,
+     "debut": "2026-12-04T13:06:00+01:00",
+     "fin": "2026-12-04T13:37:00+01:00"
+    },
+    {
+     "etape": "corrections de l'audit et relance ciblée",
+     "budget": 20,
+     "debut": "2026-12-04T13:37:00+01:00",
+     "fin": "2026-12-04T13:58:15+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-12-04T13:58:15+01:00",
+     "fin": "2026-12-04T14:00:15+01:00"
+    }
+   ],
+   "attentes": [],
+   "allersRetours": 1,
+   "modules": [],
+   "wouhaou": null,
+   "audit": {
+    "niveau": "complet",
+    "echecsPremierPassage": 6,
+    "passes": 4,
+    "minutesDePasses": 50,
+    "relances": 3,
+    "corrections": [
+     "bande du parc : défilable sans JavaScript à toutes les tailles (contenu inaccessible)",
+     "pièces du château : atténuation par la couleur, contraste tenu, ordinateur seulement",
+     "Être prévenu : feu de la maison (4/5) au lieu de retraites-feu (3/5)",
+     "« à compléter » sous les formulaires remplacé par une phrase vraie",
+     "visuels ajoutés : carte des trajets (stage), photo de chambre (réserver), ensō tracé (agenda)",
+     "effets : plan des formules marqué, barre des étapes qui démarre à l'écran, fin du défilement auto plus tôt sur téléphone",
+     "ensō de l'agenda : déclencheur sur la grille (la carte glisse pendant la cascade, position faussée de 18 px)"
+    ]
+   },
+   "effetsRetires": [],
+   "notes": "Demande de l'utilisateur : audit complet de l'expérience (ludique, beau, fluide, haut niveau), de l'organisation de chaque partie et des visuels, animations, effets et design ; ajuster pour une version optimale."
+  }
+ ]
 }

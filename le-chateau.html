@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F4F0E7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -147,7 +147,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
   <div class="conteneur pieces-grille">
     <ol class="pieces-liste">
-      <li class="piece" data-piece="0">
+      <li class="piece" data-piece="0" data-nom="L&#39;entrée">
         <figure class="media piece-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
   <picture>
     <img src="/assets/images/maison-escalier-1600.webp" srcset="/assets/images/maison-escalier-1024.webp 1024w, /assets/images/maison-escalier-1168.webp 1168w, /assets/images/maison-escalier-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 1px" alt="Le palier de l&#39;escalier de pierre monumental et sa balustrade" width="1600" height="1200" loading="lazy" decoding="async">
@@ -155,7 +155,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <h3>L&#39;entrée</h3>
         <p>La porte d&#39;entrée s&#39;ouvre sur un escalier de pierre monumental, qui monte aux chambres du premier étage.</p>
-      </li><li class="piece" data-piece="1">
+      </li><li class="piece" data-piece="1" data-nom="La salle à manger">
         <figure class="media piece-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
   <picture>
     <img src="/assets/images/chateau-salle-manger-1600.webp" srcset="/assets/images/chateau-salle-manger-1024.webp 1024w, /assets/images/chateau-salle-manger-1168.webp 1168w, /assets/images/chateau-salle-manger-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 1px" alt="La salle à manger, sa grande table et sa fenêtre" width="1600" height="1200" loading="lazy" decoding="async">
@@ -163,7 +163,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <h3>La salle à manger</h3>
         <p>Grande pièce à la cheminée de pierre, ouverte sur la cuisine. Elle se transforme à la demande en espace de méditation de 45 m².</p>
-      </li><li class="piece" data-piece="2">
+      </li><li class="piece" data-piece="2" data-nom="La cuisine">
         <figure class="media piece-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
   <picture>
     <img src="/assets/images/chateau-cuisine-1600.webp" srcset="/assets/images/chateau-cuisine-1024.webp 1024w, /assets/images/chateau-cuisine-1168.webp 1168w, /assets/images/chateau-cuisine-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 1px" alt="La cuisine baignée de soleil et sa cheminée" width="1600" height="1200" loading="lazy" decoding="async">
@@ -171,7 +171,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <h3>La cuisine</h3>
         <p>Une vraie cuisine de maison, avec son cantou : la grande cheminée traditionnelle du Périgord.</p>
-      </li><li class="piece" data-piece="3">
+      </li><li class="piece" data-piece="3" data-nom="Le petit salon">
         <figure class="media piece-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
   <picture>
     <img src="/assets/images/maison-salon1-1600.webp" srcset="/assets/images/maison-salon1-1024.webp 1024w, /assets/images/maison-salon1-1168.webp 1168w, /assets/images/maison-salon1-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 1px" alt="Le petit salon aux murs vert olive, piano et canapés" width="1600" height="1200" loading="lazy" decoding="async">
@@ -179,7 +179,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <h3>Le petit salon</h3>
         <p>Cheminée en bois et trumeau peint d&#39;une scène de chasse.</p>
-      </li><li class="piece" data-piece="4">
+      </li><li class="piece" data-piece="4" data-nom="Le grand salon">
         <figure class="media piece-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
   <picture>
     <img src="/assets/images/chateau-trumeau-1600.webp" srcset="/assets/images/chateau-trumeau-1024.webp 1024w, /assets/images/chateau-trumeau-1168.webp 1168w, /assets/images/chateau-trumeau-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 1px" alt="Le trumeau sculpté de la cheminée du grand salon" width="1600" height="2133" loading="lazy" decoding="async">
@@ -187,7 +187,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <h3>Le grand salon</h3>
         <p>Une cheminée monumentale en pierre du XVIIe siècle. Les deux salons se suivent en enfilade.</p>
-      </li><li class="piece" data-piece="5">
+      </li><li class="piece" data-piece="5" data-nom="Les tours et leurs escaliers">
         <figure class="media piece-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
   <picture>
     <img src="/assets/images/chateau-tour-ouest-1600.webp" srcset="/assets/images/chateau-tour-ouest-1024.webp 1024w, /assets/images/chateau-tour-ouest-1168.webp 1168w, /assets/images/chateau-tour-ouest-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 1px" alt="L&#39;escalier de la tour ouest aux murs ocre" width="1600" height="2133" loading="lazy" decoding="async">
@@ -195,7 +195,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <h3>Les tours et leurs escaliers</h3>
         <p>Des escaliers qui tournent dans la pierre, des murs ocre, des paliers où l&#39;on s&#39;arrête.</p>
-      </li><li class="piece" data-piece="6">
+      </li><li class="piece" data-piece="6" data-nom="Sept chambres">
         <figure class="media piece-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
   <picture>
     <img src="/assets/images/chambre-4-1600.webp" srcset="/assets/images/chambre-4-1024.webp 1024w, /assets/images/chambre-4-1168.webp 1168w, /assets/images/chambre-4-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 1px" alt="La chambre 4, cheminée et fauteuils anciens" width="1600" height="1200" loading="lazy" decoding="async">
@@ -207,6 +207,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </ol>
     <div class="pieces-vue" aria-hidden="true">
       <div class="pieces-cadre" data-effet="pieces">
+        <p class="pieces-legende"><strong><span data-piece-num>01</span> / 07</strong><span data-piece-nom>L&#39;entrée</span></p>
         <img src="/assets/images/maison-escalier-1024.webp" alt="" width="1024" height="768" loading="lazy" decoding="async" class="est-active" data-vue="0" style="object-position:52% 52%"><img src="/assets/images/chateau-salle-manger-1024.webp" alt="" width="1024" height="768" loading="lazy" decoding="async" class="" data-vue="1" style="object-position:38% 71%"><img src="/assets/images/chateau-cuisine-1024.webp" alt="" width="1024" height="768" loading="lazy" decoding="async" class="" data-vue="2" style="object-position:65% 55%"><img src="/assets/images/maison-salon1-1024.webp" alt="" width="1024" height="768" loading="lazy" decoding="async" class="" data-vue="3" style="object-position:51% 47%"><img src="/assets/images/chateau-trumeau-1024.webp" alt="" width="1024" height="768" loading="lazy" decoding="async" class="" data-vue="4" style="object-position:48% 43%"><img src="/assets/images/chateau-tour-ouest-1024.webp" alt="" width="1024" height="768" loading="lazy" decoding="async" class="" data-vue="5" style="object-position:53% 38%"><img src="/assets/images/chambre-4-1024.webp" alt="" width="1024" height="768" loading="lazy" decoding="async" class="" data-vue="6" style="object-position:58% 47%">
       </div>
     </div>

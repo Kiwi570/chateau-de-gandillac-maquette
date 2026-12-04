@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F4F0E7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -193,6 +193,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="surtitre">Les prochaines retraites de Johanna</p>
       <p>Les dates ne sont pas encore publiées : écrivez pour être prévenu dès qu&#39;elles sont fixées.</p>
       <p><a class="lien-fleche" href="#prevenu">Être prévenu de la prochaine</a></p>
+      <div class="agenda-enso" data-effet="agenda-enso" aria-hidden="true"><img class="enso-fond" src="/assets/images/enso-clair-240.webp" alt="" width="240" height="241"><img class="enso-trace" src="/assets/images/enso-clair-240.webp" alt="" width="240" height="241"></div>
     </article>
     <article class="agenda-carte evenement" data-debut="2027-02-18" data-fin="2027-02-21">
       <p class="surtitre">Aussi au château</p>
@@ -211,6 +212,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="prevenu" id="prevenu">
+  <figure class="media prevenu-media" data-fx="zoom" data-fx-force="8" style="--cadrage:38% 55%">
+  <picture>
+    <img src="/assets/images/maison-feu-1600.webp" srcset="/assets/images/maison-feu-1024.webp 1024w, /assets/images/maison-feu-1168.webp 1168w, /assets/images/maison-feu-1600.webp 1600w" sizes="100vw" alt="Un feu de bois dans l&#39;âtre de pierre" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
   <div class="conteneur prevenu-grille">
     <div>
       <h2 data-anime="lignes">Être prévenu de la prochaine retraite</h2>
@@ -220,7 +226,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="champ"><label for="p-nom">Nom</label><input id="p-nom" name="nom" autocomplete="name" required></div>
       <div class="champ"><label for="p-email">E-mail</label><input id="p-email" name="email" type="email" autocomplete="email" required></div>
       <div class="champ"><label for="p-message">Un mot pour Johanna (facultatif)</label><textarea id="p-message" name="message" rows="3"></textarea></div>
-      <p class="formulaire-donnees">Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.</p>
+      <p class="formulaire-donnees">Vos coordonnées servent seulement à vous répondre : elles ne sont ni partagées ni revendues.</p>
       <p><button class="bouton" type="submit">Être prévenu</button></p>
       <p data-message-envoi aria-live="polite"></p>
     </form>

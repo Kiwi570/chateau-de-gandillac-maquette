@@ -1,5 +1,16 @@
 # Journal des versions
 
+## v3 (4 décembre 2026) : revue complète de l'expérience
+
+- **Accueil** : sur téléphone, les « Quatre façons de venir » et la bande de photos du parc défilent toutes seules pendant le défilement de la page, comme les chambres ; l'accueil est resserré à 10 écrans sur ordinateur (11,8 sur téléphone).
+- **Le château** : la section « pièce par pièce » est resserrée ; la photo collante porte un repère qui change avec la pièce lue (« 05 / 07 · Le grand salon ») et la pièce lue ressort dans la liste.
+- **Organiser un stage** : chaque formule a son petit plan du domaine qui s'allume sur ce qu'on loue (le logis seul, ou tout le domaine avec le parc et la piscine) ; la salle de 45 m² qui grandit jusqu'à 89 m² a un parquet ; « Venir avec un groupe » montre la carte des trajets (gare TGV à 40 min, aéroport à 1 h) qui se trace ; la barre du formulaire en quatre étapes démarre quand il arrive à l'écran.
+- **Retraites** : « Être prévenu de la prochaine retraite » est posé sur le feu de cheminée de la maison ; dans l'agenda, un ensō se trace au pinceau dans la carte de Johanna.
+- **Séjourner** : sur téléphone, les fiches des chambres ont des photos plus basses (la liste est plus courte) ; la carte « Une chambre d'hôtes » de Réserver a sa photo (la fenêtre ouverte sur la campagne).
+- **Pied de page** : compact sur téléphone, en deux colonnes.
+- **Audit complet** : bande du parc défilable même sans JavaScript ; pièces du château atténuées sans perdre le contraste ; « Politique de confidentialité : à compléter » retiré sous les formulaires (phrase vraie à la place, le point reste dans la fiche du README) ; sur téléphone, les rangées qui défilent seules finissent leur course plus haut dans l'écran.
+- Numéro de version des fichiers passé à ?v=3.
+
 ## v2 (4 décembre 2026)
 
 - **Accueil, les chambres d'hôtes** : la rangée des cinq chambres défile toute seule vers la droite pendant qu'on descend dans la page (ordinateur et téléphone), de la chambre 1 à la chambre 6 ; plus de barre de défilement horizontale. Sans JavaScript, la rangée reste défilable à la main.

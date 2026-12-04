@@ -1,14 +1,27 @@
 /* Effets propres au château de Gandillac. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet. */
-import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=2';
-import { silence } from './silence.js?v=2';
-import { effetsPages } from './pages.js?v=2';
+import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=3';
+import { silence } from './silence.js?v=3';
+import { effetsPages } from './pages.js?v=3';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const ordinateur = () => window.matchMedia('(min-width: 761px)').matches;
+
+/* ——— Rangée qui défile toute seule vers la droite pendant que la page descend (chambres, façons de venir sur téléphone,
+   bande du parc). La zone ne défile plus au doigt ni au clavier : elle quitte la tabulation (convention du socle). ——— */
+function defileAuto(cadre, piste, { start = 'top 72%', end } = {}) {
+  if (!cadre || !piste || !gsap || !ST()) return;
+  if (piste.scrollWidth <= cadre.clientWidth + 4) return; /* rien à faire défiler (grille sur ordinateur) */
+  cadre.classList.add('est-auto');
+  ['tabindex', 'role', 'aria-label'].forEach((a) => cadre.removeAttribute(a));
+  gsap.fromTo(piste, { x: 0 }, {
+    x: () => -Math.max(0, piste.scrollWidth - cadre.clientWidth), ease: 'none',
+    scrollTrigger: { trigger: cadre, start, end: end || (ordinateur() ? 'bottom 10%' : 'bottom 30%'), scrub: 0.6, invalidateOnRefresh: true },
+  });
+}
 
 /* ——— Aigrettes : graines de pissenlit qui flottent dans la lumière du couchant (boucle du premier écran) ——— */
 function aigrettes() {
@@ -70,15 +83,7 @@ function surfaces() {
     strokeDashoffset: 0, fillOpacity: 1, duration: 1.1, ease: 'power2.inOut', stagger: 0.15,
     scrollTrigger: { trigger: rangee, start: 'top 80%', once: true },
   });
-  const cadre = $('.chambres-defile');
-  if (!cadre) return;
-  /* La zone ne défile plus au doigt ni au clavier : elle quitte la tabulation (convention du socle). */
-  cadre.classList.add('est-auto');
-  ['tabindex', 'role', 'aria-label'].forEach((a) => cadre.removeAttribute(a));
-  gsap.fromTo(rangee, { x: 0 }, {
-    x: () => -Math.max(0, rangee.scrollWidth - cadre.clientWidth), ease: 'none',
-    scrollTrigger: { trigger: cadre, start: 'top 72%', end: ordinateur() ? 'bottom 10%' : 'bottom top', scrub: 0.6, invalidateOnRefresh: true },
-  });
+  defileAuto($('.chambres-defile'), rangee);
 }
 
 /* ——— Parc : l'arc de 270° se trace, la bande de photos glisse ——— */
@@ -86,14 +91,7 @@ function parc() {
   const arc = $('.arc-vue');
   if (!arc || !gsap || !ST()) return;
   gsap.fromTo(arc, { strokeDashoffset: 1 }, { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: '.parc-instrument', start: 'top 85%', end: 'center 50%', scrub: 0.6 } });
-  const bande = $('[data-parc-bande]'), piste = $('.parc-piste');
-  if (bande && piste && ordinateur()) {
-    gsap.fromTo(piste, { x: 0 }, {
-      x: () => -Math.max(0, piste.scrollWidth - window.innerWidth + 40), ease: 'none',
-      scrollTrigger: { trigger: bande, start: 'top bottom', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true },
-    });
-    piste.dataset.effet = 'parc-bande';
-  }
+  defileAuto($('[data-parc-bande]'), $('.parc-piste'), { start: 'top bottom', end: ordinateur() ? 'bottom top' : 'bottom 25%' });
 }
 
 /* ——— Hôtes : les deux portraits se croisent au défilement ——— */
@@ -107,9 +105,8 @@ function hotes() {
 
 /* ——— Accès : les trajets se tracent depuis le château ——— */
 function trajets() {
-  const svg = $('.trajets');
-  if (!svg || !gsap || !ST()) return;
-  gsap.fromTo($$('.trajet', svg), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.4, ease: 'power2.inOut', stagger: 0.25, scrollTrigger: { trigger: svg, start: 'top 80%', once: true } });
+  if (!gsap || !ST()) return;
+  $$('.trajets').forEach((svg) => gsap.fromTo($$('.trajet', svg), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.4, ease: 'power2.inOut', stagger: 0.25, scrollTrigger: { trigger: svg, start: 'top 80%', once: true } }));
 }
 
 /* ——— Compte à rebours : jours avant le début d'un événement, à l'heure de Paris ——— */
@@ -138,6 +135,7 @@ demarrer({
     surfaces();
     parc();
     hotes();
+    defileAuto($('.venir-defile'), $('.venir-cartes'));
     trajets();
     comptes();
     effetsPages();

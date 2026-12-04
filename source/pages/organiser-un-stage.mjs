@@ -65,6 +65,18 @@ export default (c) => {
       ${[1, 2].map((i) => html`<article class="formule" data-formule="${i === 1 ? 'espaces' : 'chateau'}">
         <p class="formule-num">${i}</p>
         <h3>${c.t(s(`formules.f${i}`))}</h3>
+        <figure class="formule-plan" data-formule-plan data-effet="formules-plan" aria-hidden="true">
+          <svg viewBox="0 0 220 110">
+            <rect class="fp-parc${i === 2 ? ' fp-on' : ''}" style="--k:3" x="3" y="3" width="214" height="104" rx="16"/>
+            <rect class="fp-bati fp-on" style="--k:0" x="54" y="34" width="96" height="40"/>
+            <rect class="fp-bati fp-on" style="--k:1" x="40" y="26" width="20" height="48"/>
+            <rect class="fp-bati${i === 2 ? ' fp-on' : ''}" style="--k:2" x="150" y="44" width="18" height="30"/>
+            <rect class="fp-bati${i === 2 ? ' fp-on' : ''}" style="--k:2" x="168" y="40" width="34" height="34"/>
+            <rect class="fp-eau${i === 2 ? ' fp-on' : ''}" style="--k:4" x="70" y="84" width="56" height="14" rx="3"/>
+          </svg>
+          <figcaption>${c.t(s(`formules.plan${i}`))}</figcaption>
+        </figure>
+
         <p>${c.t(s(`formules.f${i}t`))}</p>
         <ul role="list">${['a', 'b', 'c'].map((x) => html`<li>${c.t(s(`formules.f${i}${x}`))}</li>`)}</ul>
         ${c.lien('organiser-un-stage', { ancre: 'demande', params: `formule=${i === 1 ? 'espaces' : 'chateau'}`, classe: 'bouton bouton--contour', texte: c.t(s('formules.choisir')) })}
@@ -89,12 +101,26 @@ export default (c) => {
 
 <section class="groupe" id="acces">
   <div class="conteneur groupe-grille">
-    <h2 data-anime="lignes">${c.t(s('acces.titre'))}</h2>
-    <dl class="groupe-temps" data-anime="cascade">
-      <div><dt>${c.t(s('acces.gareT'))}</dt><dd>${c.t(s('acces.gare'))}</dd></div>
-      <div><dt>${c.t(s('acces.aeroportT'))}</dt><dd>${c.t(s('acces.aeroport'))}</dd></div>
-    </dl>
-    <p class="groupe-transferts" data-anime>${c.t(s('acces.transferts'))}</p>
+    <div class="groupe-texte">
+      <h2 data-anime="lignes">${c.t(s('acces.titre'))}</h2>
+      <p class="groupe-transferts" data-anime>${c.t(s('acces.transferts'))}</p>
+      <p class="groupe-adresse" data-anime>${c.site.contact.adresse}</p>
+      ${c.lien('contact', { classe: 'lien-fleche', texte: c.t('accueil.venir2.itineraire') })}
+    </div>
+    <div class="trajets-carte groupe-carte">
+      <svg class="trajets" data-boucle-css viewBox="0 0 400 260" aria-hidden="true">
+        <g class="relief"><path d="M -10 210 C 60 180, 120 200, 180 176 S 300 150, 410 168"/><path d="M -10 236 C 70 214, 140 232, 210 208 S 320 190, 410 200"/><path d="M -10 120 C 50 100, 110 118, 170 96 S 290 70, 410 88"/><path d="M -10 70 C 60 52, 130 70, 200 48 S 320 26, 410 40"/></g>
+        <path class="trajet" d="M 200 130 C 150 90, 110 80, 62 54" pathLength="1" data-effet="trajets"/>
+        <path class="trajet" d="M 200 130 C 260 170, 300 200, 346 214" pathLength="1" data-effet="trajets"/>
+        <circle class="trajet-onde" cx="200" cy="130" r="10"/>
+        <circle class="trajet-chateau" cx="200" cy="130" r="7"/>
+        <circle class="trajet-bout" cx="62" cy="54" r="5"/>
+        <circle class="trajet-bout" cx="346" cy="214" r="5"/>
+      </svg>
+      <p class="tl tl-chateau"><strong>${c.t('accueil.venir2.carteChateau')}</strong></p>
+      <p class="tl tl-gare"><strong>${c.t(s('acces.gareT'))}</strong><span>${c.t(s('acces.gare'))}</span></p>
+      <p class="tl tl-aero"><strong>${c.t(s('acces.aeroportT'))}</strong><span>${c.t(s('acces.aeroport'))}</span></p>
+    </div>
   </div>
 </section>
 

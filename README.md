@@ -20,7 +20,7 @@ Adresse de la maquette : https://chateau-de-gandillac-maquette.vercel.app
 |---|---|---|
 | Mentions légales : éditeur, SIRET, directeur de la publication | pied de page | à compléter |
 | Hébergeur : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (adresse vérifiée le 3 décembre 2026 sur vercel.com) | mentions légales | à compléter |
-| Politique de confidentialité (formulaires de contact, de stage, de privatisation, « Être prévenu ») | pied de page, formulaires | à compléter |
+| Politique de confidentialité (formulaires de contact, de stage, de privatisation, « Être prévenu ») : sous les formulaires, la maquette dit seulement « ni partagées ni revendues » | pied de page, formulaires | à compléter |
 | Assurance responsabilité civile, classement ou label éventuel des chambres d'hôtes | mentions légales | à compléter |
 | Crédits des illustrations générées (6 images marquées « Illustration générée ») | mentions légales | à compléter |
 

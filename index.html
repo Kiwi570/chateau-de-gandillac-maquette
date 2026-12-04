@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F4F0E7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -130,7 +130,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p data-anime>Seul, à deux, à quinze ou avec votre groupe : le château s&#39;ouvre selon ce que vous venez y chercher.</p>
   </div>
   <div class="venir-defile" role="region" tabindex="0" aria-label="Quatre façons de venir">
-  <ul class="conteneur venir-cartes" data-anime="cascade" role="list">
+  <ul class="conteneur venir-cartes" data-anime="cascade" data-galerie role="list">
     <li class="venir-carte">
       <figure class="media venir-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
   <picture>
@@ -366,7 +366,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
   <div class="parc-bande" data-parc-bande role="region" tabindex="0" aria-label="Le parc">
-    <div class="parc-piste">
+    <div class="parc-piste" data-galerie data-effet="parc-bande">
       <figure class="media parc-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/parc-fleurs-1600.webp" srcset="/assets/images/parc-fleurs-1024.webp 1024w, /assets/images/parc-fleurs-1168.webp 1168w, /assets/images/parc-fleurs-1600.webp 1600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Un arbre en fleurs au printemps sur la pelouse" width="1600" height="1200" loading="lazy" decoding="async">

@@ -82,6 +82,7 @@ export default (c) => {
       <p class="surtitre">${c.t(r('agenda.johanna'))}</p>
       <p>${c.t(r('agenda.johannaT'))}</p>
       <p><a class="lien-fleche" href="#prevenu">${c.t(r('ouverture.action'))}</a></p>
+      <div class="agenda-enso" data-effet="agenda-enso" aria-hidden="true"><img class="enso-fond" src="/assets/images/enso-clair-240.webp" alt="" width="240" height="241"><img class="enso-trace" src="/assets/images/enso-clair-240.webp" alt="" width="240" height="241"></div>
     </article>
     <article class="agenda-carte evenement" data-debut="${evt.debut}" data-fin="${evt.fin}">
       <p class="surtitre">${c.t(r('agenda.aussi'))}</p>
@@ -102,6 +103,7 @@ export default (c) => {
 </section>
 
 <section class="prevenu" id="prevenu">
+  ${c.media({ nom: 'maison-feu', alt: alt('maison-feu'), cadrage: '38% 55%', classe: 'prevenu-media', sizes: '100vw', attrs: 'data-fx="zoom" data-fx-force="8"' })}
   <div class="conteneur prevenu-grille">
     <div>
       <h2 data-anime="lignes">${c.t(r('prevenu.titre'))}</h2>

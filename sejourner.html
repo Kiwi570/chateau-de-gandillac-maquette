@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F4F0E7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -240,6 +240,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <h2 data-anime="lignes">Réserver</h2>
   <div class="reserver-grille">
     <article class="reserver-carte">
+      <figure class="media reserver-media" data-fx="zoom" data-fx-force="6" style="--cadrage:36% 57%;aspect-ratio:16 / 10">
+  <picture>
+    <img src="/assets/images/offre-chambres-1168.webp" srcset="/assets/images/offre-chambres-1168.webp 1168w" sizes="(max-width: 900px) 92vw, 36vw" alt="Une chambre d&#39;hôtes, fenêtre ouverte sur la campagne" width="1168" height="730" loading="lazy" decoding="async">
+  </picture>
+</figure>
       <h3>Une chambre d&#39;hôtes</h3>
       <p>Choisissez votre chambre et vos dates sur la réservation en ligne du château.</p>
       <p class="reserver-prix">Dès 115 € la nuit</p>
@@ -257,7 +262,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="champ"><label for="r-nom">Nom</label><input id="r-nom" name="nom" autocomplete="name" required></div>
       <div class="champ"><label for="r-email">E-mail</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
       <div class="champ"><label for="r-message">Votre séjour en quelques mots</label><textarea id="r-message" name="message" rows="3"></textarea></div>
-      <p class="formulaire-donnees">Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.</p>
+      <p class="formulaire-donnees">Vos coordonnées servent seulement à vous répondre : elles ne sont ni partagées ni revendues.</p>
       <p><button class="bouton" type="submit">Demander les disponibilités</button></p>
       <p data-message-envoi aria-live="polite"></p>
     </form>

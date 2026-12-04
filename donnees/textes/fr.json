@@ -20,7 +20,7 @@
     "instagram": "Instagram",
     "facebook": "Facebook",
     "nouvelOnglet": "(nouvel onglet)",
-    "donnees": "Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.",
+    "donnees": "Vos coordonnées servent seulement à vous répondre : elles ne sont ni partagées ni revendues.",
     "compte": {
       "jours": "Dans {n} jours",
       "demain": "Demain",
@@ -399,7 +399,9 @@
       "f2b": "Le parc et la piscine en saison",
       "f2c": "Vous organisez tout",
       "choisir": "Choisir cette formule",
-      "ici": "Formule choisie"
+      "ici": "Formule choisie",
+      "plan1": "Le logis : salles, chambres et repas",
+      "plan2": "Tout le domaine, parc et piscine compris"
     },
     "lieux": {
       "titre": "Les lieux",

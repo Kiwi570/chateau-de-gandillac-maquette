@@ -5,7 +5,7 @@
    WebGL : bruit de déplacement et traînée verticale (8 lectures de texture), densité de pixels réduite (l'image
    agitée est floue de toute façon), rendu seulement à l'écran et seulement quand l'image bouge ; au repos, c'est la
    photo d'origine, nette, qui est affichée. Sans WebGL : la même photo floutée en fondu selon l'agitation. */
-import { boucle } from './socle/index.js?v=2';
+import { boucle } from './socle/index.js?v=3';
 
 const VS = 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
 const FS = `precision mediump float;

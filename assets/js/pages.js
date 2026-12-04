@@ -1,5 +1,5 @@
 /* Petites animations des pages intérieures. Chacune cherche ses éléments dans sa section et porte data-effet. */
-import { quand } from './socle/index.js?v=2';
+import { quand } from './socle/index.js?v=3';
 const gsap = () => window.gsap;
 const ST = () => window.ScrollTrigger;
 const $ = (s, r = document) => r.querySelector(s);
@@ -27,12 +27,19 @@ function pieces() {
   if (!cadre || !gsap() || !ST()) return;
   const vues = $$('img', cadre);
   let active = 0;
+  const num = $('[data-piece-num]', cadre), nom = $('[data-piece-nom]', cadre);
+  const items = $$('.piece');
+  const liste = $('.pieces-liste');
   const montrer = (i) => {
-    if (i === active || !vues[i]) return;
+    if (!vues[i]) return;
+    liste && liste.classList.add('a-une-active');
+    items.forEach((li, k) => li.classList.toggle('est-lue', k === i));
+    if (i === active && vues[i].classList.contains('est-active')) return;
     vues[active].classList.remove('est-active');
     vues[i].classList.add('est-active');
     active = i;
-    cadre.style.setProperty('--piece', String(i));
+    if (num) num.textContent = String(i + 1).padStart(2, '0');
+    if (nom && items[i]) nom.textContent = items[i].dataset.nom || '';
   };
   $$('.piece').forEach((li, i) => {
     ST().create({ trigger: li, start: 'top 60%', end: 'bottom 60%', onEnter: () => montrer(i), onEnterBack: () => montrer(i) });
@@ -94,6 +101,14 @@ function formules() {
   aller(0);
 }
 
+/* Organiser un stage : le plan du domaine s'allume sur ce que chaque formule loue. */
+function formulesPlans() {
+  if (!ST()) return;
+  $$('[data-formule-plan]').forEach((f) => {
+    ST().create({ trigger: f, start: 'top 80%', once: true, onEnter: () => f.classList.add('est-allume') });
+  });
+}
+
 /* Formulaire en quatre étapes : une étape à la fois avec JavaScript, toutes visibles sans. */
 function etapes() {
   const form = $('[data-etapes]');
@@ -119,6 +134,21 @@ function etapes() {
   suiv.addEventListener('click', () => montrer(i + 1, true));
   form.classList.add('par-etapes');
   montrer(0, false);
+  /* La barre part de zéro et prend sa première marche quand le formulaire arrive à l'écran. */
+  if (barre && ST() && document.documentElement.dataset.arrivee !== 'retour') {
+    barre.style.transform = 'scaleX(0)';
+    ST().create({ trigger: form, start: 'top 85%', once: true, onEnter: () => { barre.style.transform = `scaleX(${(i + 1) / blocs.length})`; } });
+  }
+}
+
+/* Retraites : dans la carte de Johanna, l'ensō se trace au pinceau quand on la lit.
+   Déclencheur : la grille, jamais la carte (elle glisse pendant la cascade, sa position mesurée serait fausse). */
+function agendaEnso() {
+  const e = $('.agenda-enso');
+  if (!e) return;
+  const trace = $('.enso-trace', e);
+  if (!gsap() || !ST() || document.documentElement.dataset.arrivee === 'retour' || matchMedia('(prefers-reduced-motion: reduce)').matches) { trace.style.setProperty('--p', 1); return; }
+  gsap().fromTo(trace, { '--p': 0 }, { '--p': 1, ease: 'none', scrollTrigger: { trigger: e.closest('.agenda-grille') || e, start: 'top 75%', end: 'bottom 45%', scrub: 0.8 } });
 }
 
 /* Séjourner : les barres des surfaces grandissent ; l'échéancier se trace. */
@@ -145,7 +175,7 @@ function chemin() {
 }
 
 export function effetsPages() {
-  [bandeau, tours, pieces, planAile, respiration, osaka, salle, formules, etapes, barres, echeancier, chemin].forEach((f) => {
+  [bandeau, tours, pieces, planAile, respiration, osaka, salle, formules, formulesPlans, etapes, agendaEnso, barres, echeancier, chemin].forEach((f) => {
     try { f(); } catch (err) { console.error('[pages]', f.name, err); }
   });
 }
