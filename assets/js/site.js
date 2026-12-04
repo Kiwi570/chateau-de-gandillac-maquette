@@ -1,8 +1,8 @@
 /* Effets propres au château de Gandillac. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet. */
-import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=1';
-import { silence } from './silence.js?v=1';
-import { effetsPages } from './pages.js?v=1';
+import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=2';
+import { silence } from './silence.js?v=2';
+import { effetsPages } from './pages.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -60,7 +60,8 @@ function frise() {
   });
 }
 
-/* ——— Chambres : le carré de chaque chambre se dessine à l'échelle de sa surface ——— */
+/* ——— Chambres : la rangée défile toute seule vers la droite pendant que la page descend,
+   et le carré de chaque chambre se dessine à l'échelle de sa surface ——— */
 function surfaces() {
   const rangee = $('.chambres-rangee');
   if (!rangee || !gsap || !ST()) return;
@@ -69,10 +70,15 @@ function surfaces() {
     strokeDashoffset: 0, fillOpacity: 1, duration: 1.1, ease: 'power2.inOut', stagger: 0.15,
     scrollTrigger: { trigger: rangee, start: 'top 80%', once: true },
   });
-  /* La rangée glisse un peu pendant que la section passe (ordinateur) : on voit qu'elle continue à droite. */
-  if (ordinateur()) {
-    gsap.fromTo($$('.chambre', rangee), { x: 60 }, { x: 0, ease: 'none', scrollTrigger: { trigger: rangee, start: 'top bottom', end: 'bottom 40%', scrub: 0.5 } });
-  }
+  const cadre = $('.chambres-defile');
+  if (!cadre) return;
+  /* La zone ne défile plus au doigt ni au clavier : elle quitte la tabulation (convention du socle). */
+  cadre.classList.add('est-auto');
+  ['tabindex', 'role', 'aria-label'].forEach((a) => cadre.removeAttribute(a));
+  gsap.fromTo(rangee, { x: 0 }, {
+    x: () => -Math.max(0, rangee.scrollWidth - cadre.clientWidth), ease: 'none',
+    scrollTrigger: { trigger: cadre, start: 'top 72%', end: ordinateur() ? 'bottom 10%' : 'bottom top', scrub: 0.6, invalidateOnRefresh: true },
+  });
 }
 
 /* ——— Parc : l'arc de 270° se trace, la bande de photos glisse ——— */

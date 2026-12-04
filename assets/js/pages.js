@@ -1,5 +1,5 @@
 /* Petites animations des pages intérieures. Chacune cherche ses éléments dans sa section et porte data-effet. */
-import { quand } from './socle/index.js?v=1';
+import { quand } from './socle/index.js?v=2';
 const gsap = () => window.gsap;
 const ST = () => window.ScrollTrigger;
 const $ = (s, r = document) => r.querySelector(s);

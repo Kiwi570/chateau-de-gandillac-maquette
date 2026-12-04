@@ -229,6 +229,9 @@ html.js:not(.secours):not([data-arrivee="retour"]) .frise-trait { transform: sca
 .chambres-tete p { margin: 0; max-width: 36em; }
 .chambres-prix { font-family: var(--police-titres); font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); color: var(--olive); white-space: nowrap; }
 .chambres-defile { overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); scrollbar-width: thin; }
+/* Avec JavaScript, la rangée défile toute seule pendant que la page descend : plus de barre de défilement. */
+.chambres-defile.est-auto { overflow: hidden; scroll-snap-type: none; }
+.chambres-defile.est-auto .chambres-rangee { will-change: transform; }
 .chambres-rangee { list-style: none; margin: 0; width: max-content; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(280px, 26vw); gap: clamp(14px, 1.6vw, 24px); padding: 4px max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)) 18px; }
 .chambre { scroll-snap-align: start; background: var(--chaux); border-radius: var(--rayon); overflow: hidden; position: relative; }
 .chambre-media { aspect-ratio: 4 / 3; }

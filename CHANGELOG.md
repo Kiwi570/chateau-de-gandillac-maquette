@@ -1,5 +1,10 @@
 # Journal des versions
 
+## v2 (4 décembre 2026)
+
+- **Accueil, les chambres d'hôtes** : la rangée des cinq chambres défile toute seule vers la droite pendant qu'on descend dans la page (ordinateur et téléphone), de la chambre 1 à la chambre 6 ; plus de barre de défilement horizontale. Sans JavaScript, la rangée reste défilable à la main.
+- Numéro de version des fichiers passé à ?v=2 : les visiteurs reçoivent la nouvelle version sans vider leur cache.
+
 ## v1 (3 décembre 2026)
 
 La base de la maquette.

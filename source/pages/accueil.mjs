@@ -121,7 +121,7 @@ export default (c) => {
     <p class="chambres-prix" data-anime>${c.t('accueil.chambres.prix')}</p>
   </div>
   <div class="chambres-defile" role="region" tabindex="0" aria-label="${c.s('accueil.chambres.titre')}">
-  <ul class="chambres-rangee" role="list">
+  <ul class="chambres-rangee" role="list" data-galerie data-effet="chambres-defilent">
     ${c.donnees.chambres.map((ch, i) => {
       const cote = Math.round(64 * Math.sqrt(ch.m2 / maxM2));
       return html`<li class="chambre" style="--i:${i}">

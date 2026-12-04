@@ -2,16 +2,46 @@
   "nom": "Château de Gandillac",
   "adresse": "https://chateau-de-gandillac-maquette.vercel.app",
   "siteActuel": "www.chateaudegandillac.fr",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "le-chateau", "retraites", "organiser-un-stage", "sejourner", "contact"],
-  "actionEntete": { "page": "sejourner", "ancre": "reserver" },
-  "couleurs": { "fond": "#F4F0E7", "texte": "#2B2C1B", "voile": "#2B2C1B", "ouverture": "#2B2C1B", "menu": "#2B2C1B", "theme": "#F4F0E7" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "le-chateau",
+    "retraites",
+    "organiser-un-stage",
+    "sejourner",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "sejourner",
+    "ancre": "reserver"
+  },
+  "couleurs": {
+    "fond": "#F4F0E7",
+    "texte": "#2B2C1B",
+    "voile": "#2B2C1B",
+    "ouverture": "#2B2C1B",
+    "menu": "#2B2C1B",
+    "theme": "#F4F0E7"
+  },
   "formeVoile": "vague",
-  "contact": { "telephone": "06 07 26 98 43", "telephoneLien": "+33607269843", "email": "contact@chateaudegandillac.fr", "adresse": "660 route du Château, 24320 Saint-Martial-Viveyrol" },
-  "polices": ["/assets/fonts/eb-garamond-latin-400-normal.woff2", "/assets/fonts/hanken-grotesk-latin-400-normal.woff2"],
+  "contact": {
+    "telephone": "06 07 26 98 43",
+    "telephoneLien": "+33607269843",
+    "email": "contact@chateaudegandillac.fr",
+    "adresse": "660 route du Château, 24320 Saint-Martial-Viveyrol"
+  },
+  "polices": [
+    "/assets/fonts/eb-garamond-latin-400-normal.woff2",
+    "/assets/fonts/hanken-grotesk-latin-400-normal.woff2"
+  ],
   "imagePartage": "accueil-ouverture-1280.webp",
   "curseur": false,
   "reservation": "https://chateau-de-gandillac.amenitiz.io/booking/room",
-  "reseaux": { "instagram": "https://www.instagram.com/chateaudegandillac", "facebook": "https://www.facebook.com/chateaudegandillacOfficiel" }
+  "reseaux": {
+    "instagram": "https://www.instagram.com/chateaudegandillac",
+    "facebook": "https://www.facebook.com/chateaudegandillacOfficiel"
+  }
 }

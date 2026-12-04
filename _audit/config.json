@@ -1,5 +1,23 @@
 {
   "siteActuel": "www.chateaudegandillac.fr",
-  "pagesTypes": ["/", "/retraites", "/sejourner"],
-  "effets": ["silence", "aigrettes", "chiffres-facons", "frise-siecles", "surfaces", "arc-270", "hotes", "trajets", "etoiles", "respiration", "salle-qui-grandit", "echeancier"]
+  "pagesTypes": [
+    "/",
+    "/retraites",
+    "/sejourner"
+  ],
+  "effets": [
+    "silence",
+    "aigrettes",
+    "chiffres-facons",
+    "frise-siecles",
+    "surfaces",
+    "arc-270",
+    "hotes",
+    "trajets",
+    "etoiles",
+    "respiration",
+    "salle-qui-grandit",
+    "echeancier",
+    "chambres-defilent"
+  ]
 }

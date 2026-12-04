@@ -127,6 +127,47 @@
       },
       "effetsRetires": [],
       "notes": "Moment construit en 8 min (scène collante WebGL réactive à la vitesse). Images Grok reçues pendant la construction du moment ; un faux texte effacé sur g-retraite-assise."
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.1",
+      "perimetre": [
+        "accueil"
+      ],
+      "etapes": [
+        {
+          "etape": "retouche : rangée des chambres qui défile au défilement",
+          "budget": 10,
+          "debut": "2026-12-04T12:48:00+01:00",
+          "fin": "2026-12-04T12:50:00+01:00"
+        },
+        {
+          "etape": "audit ciblé (accueil)",
+          "budget": 10,
+          "debut": "2026-12-04T12:50:00+01:00",
+          "fin": "2026-12-04T12:56:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-04T12:56:00+01:00",
+          "fin": "2026-12-04T12:58:00+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 1,
+      "modules": [],
+      "wouhaou": null,
+      "audit": {
+        "niveau": "standard ciblé sur /",
+        "echecsPremierPassage": 0,
+        "passes": 1,
+        "minutesDePasses": 6,
+        "relances": 0,
+        "corrections": []
+      },
+      "effetsRetires": [],
+      "notes": "Demande de l'utilisateur : la rangée des chambres de l'accueil défile toute seule vers la droite pendant le défilement vertical (scrub sans épinglage, comme la bande du parc)."
     }
   ]
 }
